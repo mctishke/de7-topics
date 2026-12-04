@@ -1,52 +1,41 @@
 {
-  "generated_at": "2026-12-03T04:27:23.614609+00:00",
-  "date": "2026-12-03",
-  "de7_title": "De 7 Extra | Overlijden Warren Buffett: 'Uithangbord van het kapitalisme maar hij toonde ook waar de grenzen liggen'",
-  "de7_matched_count": 0,
+  "generated_at": "2026-12-04T05:39:12.195169+00:00",
+  "date": "2026-12-04",
+  "de7_title": "04/12 | Salariswagen in drie jaar tijd een derde duurder | NSA en techreuzen waarschuwen voor ‘kwantumdreiging’ | Belgische popart in Duinkerke",
+  "de7_matched_count": 1,
   "articles": [
     {
-      "id": "10707127",
-      "title": "Langdurig zieken kosten grote bedrijven tienduizenden euro’s extra",
-      "link": "https://www.tijd.be/r/t/1/id/10707127",
+      "id": "10707858",
+      "title": "Salariswagen in drie jaar tijd een derde duurder",
+      "link": "https://www.tijd.be/r/t/1/id/10707858",
+      "category": "Netto",
+      "description": "De mediane cataloguswaarde van een nieuwe salariswagen is in ons land in drie jaar tijd met liefst een derde toegenomen, van net geen 37.000 euro in 2023 tot ruim 48.000 euro vandaag.",
+      "pubDate": "Fri, 04 Dec 2026 04:02:20 GMT",
+      "score": 14,
+      "in_de7": true,
+      "image": "https://images.tijd.be/view?iid=Elvis:7B1s3A87qx48jD-764-7Aa&context=ONLINE&ratio=16/9&width=480&u=1796335456000"
+    },
+    {
+      "id": "10708159",
+      "title": "Salariswagen in drie jaar tijd een derde duurder | NSA en techreuzen waarschuwen voor ‘kwantumdreiging’ | Belgische popart in Duinkerke",
+      "link": "https://www.tijd.be/r/t/1/id/10708159",
+      "category": "Podcasts",
+      "description": "De 7 is een dagelijkse podcast van De Tijd. U krijgt het nieuws dat u nodig heeft om uw dag goed te starten in zeven punten.",
+      "pubDate": "Fri, 04 Dec 2026 05:03:13 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:D5qdfbSIKTz8cNh_7E2gDA&context=ONLINE&ratio=16/9&width=480&u=1796360617000"
+    },
+    {
+      "id": "10708007",
+      "title": "Congolese ‘vredesdeal’ biedt VS toegang tot kobalt en koper, maar geeft eigen bevolking niets",
+      "link": "https://www.tijd.be/r/t/1/id/10708007",
       "category": "Politiek & Economie",
-      "description": "In december vraagt de Rijksdienst voor Sociale Zekerheid (RSZ) een eerste solidariteitsbijdrage aan grotere bedrijven voor langdurig zieke medewerkers. Externe preventiediensten waarschuwen voor meerkosten van tien- tot honderdduizenden euro’s. ‘Maar een sanctie leidt niet automatisch tot betere re-integratie.’",
-      "pubDate": "Thu, 03 Dec 2026 04:01:47 GMT",
-      "score": 4,
+      "description": "Een jaar na de vredesdeal tussen Congo en Rwanda hebben Amerikaanse mijnbedrijven stilaan wat ze wilden: toegang tot de vele grondrijkdommen. Voor de Congolezen zelf verandert er amper iets. In het oosten duurt de oorlog voort.",
+      "pubDate": "Fri, 04 Dec 2026 04:02:26 GMT",
+      "score": 3,
       "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:Aduz2knu4-58XFrEjkt67F&context=ONLINE&ratio=16/9&width=480&u=1796240798000"
-    },
-    {
-      "id": "10707843",
-      "title": "Registratie .be-adressen verhuist van Amerikaanse naar Franse servers",
-      "link": "https://www.tijd.be/r/t/1/id/10707843",
-      "category": "Ondernemen",
-      "description": "DNS Belgium, de beheerder van 1,7 miljoen .be-domeinnamen, ruilt de cloudaanbieder AWS (Amazon) voor het Franse Scaleway. ‘We willen minder afhankelijk zijn van Amerikaanse technologie.'",
-      "pubDate": "Thu, 03 Dec 2026 04:01:36 GMT",
-      "score": 4,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:5f1q8V1baAqAX-A2mvooGO&context=ONLINE&ratio=16/9&width=480&u=1796198797000"
-    },
-    {
-      "id": "10707926",
-      "title": "Vlaanderen haakt af voor overname Noordzee Helikopters",
-      "link": "https://www.tijd.be/r/t/1/id/10707926",
-      "category": "Ondernemen",
-      "description": "Vlaanderen heeft zich in de laatste rechte lijn teruggetrokken als medeovernemer van Noordzee Helikopters Vlaanderen (NHV). Daardoor hangt de overname van het Oostendse helikopterbedrijf aan een zijden draadje.",
-      "pubDate": "Thu, 03 Dec 2026 04:01:52 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:0D7RP_1dqJQ9emNwPAqsKE&context=ONLINE&ratio=16/9&width=480&u=1796245074000"
-    },
-    {
-      "id": "10707888",
-      "title": "Bedrijven die veel vergaderen schrikken werknemers af, bewijst studie",
-      "link": "https://www.tijd.be/r/t/1/id/10707888",
-      "category": "Ondernemen",
-      "description": "Kandidaten zijn minder bereid te solliciteren bij bedrijven die vaker vergaderen. Dat besluiten onderzoekers van de UGent in een nieuwe studie.",
-      "pubDate": "Thu, 03 Dec 2026 04:01:49 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:3Rc5bfJJqgNB5D6M8_I7og&context=ONLINE&ratio=16/9&width=480&u=1796245755000"
+      "image": "https://images.tijd.be/view?iid=Elvis:Bq1PfaaEqv_9qtcVZtTeU5&context=ONLINE&ratio=16/9&width=480&u=1796335526000"
     }
   ]
 }
