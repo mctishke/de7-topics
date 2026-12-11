@@ -1,184 +1,19 @@
 {
-  "generated_at": "2026-12-10T07:54:05.888407+00:00",
-  "date": "2026-12-10",
-  "de7_title": "10/12 | Twee op drie Vlaamse tandartsen nemen geen nieuwe patiënten aan | Jensen Huang werkt gratis voor Nvidia tot en met 2028 | Fed hint op twee renteverhogingen in 2027",
-  "de7_matched_count": 1,
+  "generated_at": "2026-12-11T00:50:33.622830+00:00",
+  "date": "2026-12-11",
+  "de7_title": "De 7 Extra | Storm bij Nvidia nog niet gaan liggen: 'Er zit een gigantische crisiskorting op het aandeel'",
+  "de7_matched_count": 0,
   "articles": [
     {
-      "id": "10708670",
-      "title": "Twee op drie Vlaamse tandartsen nemen geen nieuwe patiënten aan",
-      "link": "https://www.tijd.be/r/t/1/id/10708670",
+      "id": "10709086",
+      "title": "De Wever verdedigt Verlinden, maar Bouchez laat CD&V verder zweten",
+      "link": "https://www.tijd.be/r/t/1/id/10709086",
       "category": "Politiek & Economie",
-      "description": "Een nieuwe tandarts vinden blijft in ons land moeilijk, blijkt uit onderzoek van de consumentenorganisatie Testaankoop en het ziekenfonds Solidaris. Vooral in Vlaanderen is het probleem groot: bij twee op de drie praktijken lukt een eerste afspraak maken niet.",
-      "pubDate": "Thu, 10 Dec 2026 05:00:00 GMT",
-      "score": 12,
-      "in_de7": true,
-      "image": "https://images.tijd.be/view?iid=Elvis:5P710wiYqL-AY5nRGwy_Cd&context=ONLINE&ratio=16/9&width=480&u=1796884689000"
-    },
-    {
-      "id": "10708798",
-      "title": "20 miljoen dollar voor Antwerps Beebop.ai: ‘Je kan meer geld halen uit je thuisbatterijen’",
-      "link": "https://www.tijd.be/r/t/1/id/10708798",
-      "category": "Ondernemen",
-      "description": "Ondernemer en wiskundeknobbel Jan-Willem Rombouts ontwikkelde met Beebop.ai technologie om laadpalen en batterijen bij je thuis in te zetten als virtuele energiecentrales en zo te profiteren van prijspieken en -dalen. Het haalt 20 miljoen dollar op voor groei in Europa en de VS. ‘We hebben aangetoond dat ons model internationaal schaalbaar is.’",
-      "pubDate": "Thu, 10 Dec 2026 05:05:46 GMT",
-      "score": 6,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:1i8qwZacKtm9s9jhLLz4S0&context=ONLINE&ratio=16/9&width=480&u=1796851528000"
-    },
-    {
-      "id": "10708893",
-      "title": "Nederland somber over tegenhouden Amerikaanse exportwet die ASML schaadt",
-      "link": "https://www.tijd.be/r/t/1/id/10708893",
-      "category": "Politiek & Economie",
-      "description": "’90 procent kans dat de wet erdoor komt.’ Sjoerd Sjoerdsma, de Nederlandse minister van Buitenlandse Handel, is somber over het tegenhouden van de Match Act, die Washington zou toelaten exportbeperkingen op te leggen aan buitenlandse chipbedrijven.",
-      "pubDate": "Thu, 10 Dec 2026 06:17:25 GMT",
-      "score": 4,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:BBE_TRpaqyf8e_24idT7IP&context=ONLINE&ratio=16/9&width=480&u=1796886098000"
-    },
-    {
-      "id": "10708257",
-      "title": "Welke aandelen en ETF’s winnen bij een hoge rente?",
-      "link": "https://www.tijd.be/r/t/1/id/10708257",
-      "category": "Netto",
-      "description": "Een hogere rente weegt op de waardering van aandelen, maakt lenen duurder en geeft beleggers opnieuw meer keuze. Ook binnen een ETF-portefeuille zijn de gevolgen groot: in dit klimaat winnen obligatie- en geldmarkttrackers aan belang.",
-      "pubDate": "Thu, 10 Dec 2026 00:31:00 GMT",
-      "score": 4,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:6LzoyIM4a6D80-e7EI7Pg2&context=ONLINE&ratio=16/9&width=480&u=1796827621000"
-    },
-    {
-      "id": "10708586",
-      "title": "Sharon Bell (Goldman Sachs): ‘Groeiaandelen zijn aantrekkelijk nu de waarderingen zo zijn gedaald’",
-      "link": "https://www.tijd.be/r/t/1/id/10708586",
-      "category": "Netto",
-      "description": "De AI-koorts en de rentestijging hebben van 2026 een woelig beursjaar gemaakt. In 2027 kan het nog veel meer alle kanten uit, al rekent Goldman Sachs-aandelenstrateeg Sharon Bell op een verder stijgende markt. ‘We geloven dat de hyperscalers hun rekenkracht voor AI te gelde kunnen maken.’",
-      "pubDate": "Thu, 10 Dec 2026 04:30:41 GMT",
-      "score": 3,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:3242ilfn4lj90c-FLRo1aG&context=ONLINE&ratio=16/9&width=480&u=1796821721000"
-    },
-    {
-      "id": "10708777",
-      "title": "In november was de aarde voor het eerst 2 graden warmer dan normaal",
-      "link": "https://www.tijd.be/r/t/1/id/10708777",
-      "category": "Dossiers",
-      "description": "November was de eerste maand ooit waarin de aarde gemiddeld meer dan 2 graden warmer was dan het pre-industriële gemiddelde. Een uitzonderlijk sterke El Niño versterkt de gevolgen van de klimaatverandering en duwt de opwarming naar een nieuw record.",
-      "pubDate": "Thu, 10 Dec 2026 03:00:00 GMT",
-      "score": 3,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:Aop6XIBIqUq8qA0dCh6ghL&context=ONLINE&ratio=16/9&width=480&u=1796885867000"
-    },
-    {
-      "id": "10708763",
-      "title": "Consultant Vincent Vandeputte (36): ‘Bij een huis stellen mensen zich die vragen vanzelf. Bij aandelen gebeurt dat veel minder’",
-      "link": "https://www.tijd.be/r/t/1/id/10708763",
-      "category": "Netto",
-      "description": "Veel beleggers proberen te voorspellen welke markt of sector het hardst zal stijgen. , zelfstandig consultant Vincent Vandeputte deed dat als beginnende belegger ook. Intussen gooit hij het over een andere boeg. Voor het beheer van zijn portefeuille rekent hij nu op de kennis van experts.",
-      "pubDate": "Thu, 10 Dec 2026 00:31:06 GMT",
-      "score": 3,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:6R2iIhxBaw49Emq2OTvqLT&context=ONLINE&ratio=16/9&width=480&u=1796822477000"
-    },
-    {
-      "id": "10708756",
-      "title": "Studente Hanne Verelst (23): ‘Het was mijn eerste aankoop en meteen mijn slechtste. Maar ik ben er niet door afgeschrikt’",
-      "link": "https://www.tijd.be/r/t/1/id/10708756",
-      "category": "Netto",
-      "description": "Haar eerste individuele aandeel kocht ze te duur in; dat leverde meteen kopbrekens op. Maar van die valse start heeft studente Hanne Verelst meer geleerd dan van welk handboek ook.",
-      "pubDate": "Thu, 10 Dec 2026 00:31:00 GMT",
-      "score": 3,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:DmMPrkyF4BcBiMfQ0c74U8&context=ONLINE&ratio=16/9&width=480&u=1796822525000"
-    },
-    {
-      "id": "10708899",
-      "title": "Nationale Bank tuimelt nu ook uit ‘kleintjesbarometer’ van Euronext",
-      "link": "https://www.tijd.be/r/t/1/id/10708899",
-      "category": "Markten Live",
-      "description": "Bijna een kwarteeuw nadat Nationale Bank ei zo na de Bel20 in geraakt is, tuimelt het gedecimeerde oudste aandeel van de Brusselse beurs nu ook uit de Bel Small-index.",
-      "pubDate": "Thu, 10 Dec 2026 07:15:12 GMT",
+      "description": "In een poging om nog iets van zijn regering en de begroting te maken, heeft Bart De Wever (N-VA) in de Kamer duidelijk gemaakt dat hij minister van Justitie Annelies Verlinden (CD&V) niet laat vallen. Maar de spanning blijft te snijden: de moties van de oppositie konden niet van tafel geveegd worden doordat MR-voorzitter Georges-Louis Bouchez zijn stem niet uitbracht.",
+      "pubDate": "Thu, 10 Dec 2026 23:15:59 GMT",
       "score": 2,
       "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:2vi85tfwKHJBUMTMAApBAX&context=ONLINE&ratio=16/9&width=480&u=1796886916000"
-    },
-    {
-      "id": "10708833",
-      "title": "Binnenkijken in het appartement van interieurarchitecte Hélène Rebelo in Brussel",
-      "link": "https://www.tijd.be/r/t/1/id/10708833",
-      "category": "Sabato",
-      "description": "Interieurarchitecte Hélène Rebelo schrapt het liefst de klassieke eetkamer, zet zonder verpinken tuinstoelen in haar living en mixt rommelmarktvondsten met Memphis-geïnspireerde designtoppers alsof het de gewoonste zaak is. Wij mochten binnenkijken in haar appartement in Brussel.",
-      "pubDate": "Thu, 10 Dec 2026 05:45:51 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:FQolIsZB49x8sNANZsUsqw&context=ONLINE&ratio=16/9&width=480&u=1796828559000"
-    },
-    {
-      "id": "10708204",
-      "title": "Nieuwe speekseltest kan vermoeidheid bij bestuurders meten",
-      "link": "https://www.tijd.be/r/t/1/id/10708204",
-      "category": "Politiek & Economie",
-      "description": "Niet alleen drank en drugs tasten de rijvaardigheid aan, ook vermoeidheid. Zes op de tien Belgen zitten ‘s nachts nochtans met een slaaptekort achter het stuur, stelt het verkeersinstituut VIAS vast. Het werkt mee aan een speekseltest die daar verandering in wil brengen.",
-      "pubDate": "Thu, 10 Dec 2026 04:00:31 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:9QSSYuF04dK8ada0HwW-Vu&context=ONLINE&ratio=16/9&width=480&u=1796851482000"
-    },
-    {
-      "id": "10708734",
-      "title": "Wat moet u weten over de meerwaardebelasting met het jaareinde in zicht?",
-      "link": "https://www.tijd.be/r/t/1/id/10708734",
-      "category": "Netto",
-      "description": "Met het jaareinde in zicht nadert het moment van de waarheid voor beleggers. Welke stappen kunt u de komende weken nog zetten om optimaal gebruik te maken van de vrijstelling, en hoe bereidt u zich voor op die eerste aangifte?",
-      "pubDate": "Thu, 10 Dec 2026 00:40:35 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:6EJjojwxa5O8LsgpgGtXPd&context=ONLINE&ratio=16/9&width=480&u=1796822236000"
-    },
-    {
-      "id": "10708712",
-      "title": "Met welke veilige spaarproducten klopt u in 2027 de inflatie?",
-      "link": "https://www.tijd.be/r/t/1/id/10708712",
-      "category": "Netto",
-      "description": "Door de gestegen rentes leveren veilige spaarproducten vandaag al meer op dan bij het begin van het jaar. Toch zal het ook in 2027 een helse opdracht worden om met spaarboekjes, termijnrekeningen of spaarverzekeringen de koopkracht van uw spaargeld te beschermen.",
-      "pubDate": "Thu, 10 Dec 2026 00:31:14 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:6a-2wwZ1aZi8YMig951q7N&context=ONLINE&ratio=16/9&width=480&u=1796827674000"
-    },
-    {
-      "id": "10708713",
-      "title": "In 10 stappen naar een interessante obligatieportefeuille",
-      "link": "https://www.tijd.be/r/t/1/id/10708713",
-      "category": "Netto",
-      "description": "De stijgende rente maakt veel verliezers, maar ook één winnaar: de koper van nieuwe obligaties. Maar hoe neemt u een obligatie in portefeuille?",
-      "pubDate": "Thu, 10 Dec 2026 00:31:10 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:BMtllQzn4bBB9Yc4nkBxCY&context=ONLINE&ratio=16/9&width=480&u=1796827857000"
-    },
-    {
-      "id": "10708891",
-      "title": "Twee op drie Vlaamse tandartsen nemen geen nieuwe patiënten aan | Jensen Huang werkt gratis voor Nvidia | Fed hint op twee renteverhogingen in 2027",
-      "link": "https://www.tijd.be/r/t/1/id/10708891",
-      "category": "Podcasts",
-      "description": "‘De 7’ is een dagelijkse podcast van De Tijd. U krijgt het nieuws dat u nodig heeft om uw dag goed te starten in zeven punten.",
-      "pubDate": "Thu, 10 Dec 2026 05:32:02 GMT",
-      "score": 1,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:D5qdfbSIKTz8cNh_7E2gDA&context=ONLINE&ratio=16/9&width=480&u=1796882922000"
-    },
-    {
-      "id": "10708685",
-      "title": "Geen maat op de rente: waarom de hoge tarieven een blijver zijn en hoe u daarvan profiteert",
-      "link": "https://www.tijd.be/r/t/1/id/10708685",
-      "category": "Netto",
-      "description": "Voor wie geld leent, voelt de hoge rente als een zure appel. Maar voor slimme spaarders en beleggers bieden die hoge rentetarieven ook kansen. Experts leggen uit waarom de tijd van de flinterdunne spaarvergoedingen definitief voorbij is en hoe u daar uw voordeel mee kunt doen.",
-      "pubDate": "Thu, 10 Dec 2026 00:35:24 GMT",
-      "score": 1,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:5321Zu8Ia3x9F6TuKFwJrI&context=ONLINE&ratio=16/9&width=480&u=1796827965000"
+      "image": "https://images.tijd.be/view?iid=Elvis:3ocgS6jY43880A2Czvqzct&context=ONLINE&ratio=16/9&width=480&u=1796944559000"
     }
   ]
 }
