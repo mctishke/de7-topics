@@ -1,9 +1,141 @@
 {
-  "generated_at": "2026-12-16T00:50:00.695351+00:00",
+  "generated_at": "2026-12-16T15:42:20.791257+00:00",
   "date": "2026-12-16",
-  "de7_title": "15/12 | De Wever houdt verkiezingen voorlopig af | WorxInvest haalt recordbedrag op, wil 'dé langetermijninvesteerder' worden | Schopt David Lisnard het tot president van Frankrijk?",
+  "de7_title": "De 7 Extra | Banksy en de massale handel in valse kunst",
   "de7_matched_count": 0,
   "articles": [
+    {
+      "id": "10709541",
+      "title": "Ruim 130 veilinghuizen en galeries betrapt met duizend valse Banksy’s, ook in België",
+      "link": "https://www.tijd.be/r/t/1/id/10709541",
+      "category": "Tijd",
+      "description": "Zeker 136 veilinghuizen en galeries in 25 landen, ook in België, hebben de voorbije jaren massa’s valse kunstwerken van Banksy verkocht voor prijzen die oplopen tot meer dan 40.000 euro per stuk. Dat blijkt uit een internationaal onderzoek dat De Tijd opstartte en coördineerde naar duizend valse werken van de Britse straatkunstenaar. We ontsluieren zo een wereldwijde handel in valse kunst - lang niet alleen van Banksy.",
+      "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "score": 6,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:EOfQ4QXlabfA2oF-D2vbdO&context=ONLINE&ratio=16/9&width=480&u=1797425955000"
+    },
+    {
+      "id": "10709617",
+      "title": "EnergyVision zet opmars voort en koopt concurrent voor 10 miljoen euro",
+      "link": "https://www.tijd.be/r/t/1/id/10709617",
+      "category": "Ondernemen",
+      "description": "EnergyVision doet zijn tweede overname in korte tijd en koopt de energieleverancier Ecofix Gas & Power.",
+      "pubDate": "Wed, 16 Dec 2026 06:54:09 GMT",
+      "score": 5,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:1jfM8HGr4NuAh0hmrpFvLu&context=ONLINE&ratio=16/9&width=480&u=1797416092000"
+    },
+    {
+      "id": "10709698",
+      "title": "Ondernemers achter Argentijnse ‘doomsdayranch’ kopen groot extra landgoed",
+      "link": "https://www.tijd.be/r/t/1/id/10709698",
+      "category": "Ondernemen",
+      "description": "De eigenaars van een afgelegen ranch in Argentinië, die dienstdoet als schuilplaats voor een eventuele Derde Wereldoorlog, hebben hun domein gevoelig uitgebreid. De overname van een naburig landgoed ter grootte van Mallorca verdeelt de publieke opinie in het land.",
+      "pubDate": "Wed, 16 Dec 2026 15:15:20 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:E9nUKGjrKPv8jBAP_m4jR-&context=ONLINE&ratio=16/9&width=480&u=1797434346000"
+    },
+    {
+      "id": "10709656",
+      "title": "Veto’s van VS en Rusland blokkeren benoeming VN-chef",
+      "link": "https://www.tijd.be/r/t/1/id/10709656",
+      "category": "Politiek & Economie",
+      "description": "De benoeming van de nieuwe baas van de Verenigde Naties zit in een impasse. De Verenigde Staten en Rusland trekken samen op om de benoeming naar hun hand te zetten, met een omstreden kandidate uit de Emiraten als hun favoriet.",
+      "pubDate": "Wed, 16 Dec 2026 14:16:29 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:9VdU_D_EKfEAW56f76JiGg&context=ONLINE&ratio=16/9&width=480&u=1797431871000"
+    },
+    {
+      "id": "10709683",
+      "title": "‘Groep achter Kruidvat geeft nog dit jaar startschot voor beursgang’",
+      "link": "https://www.tijd.be/r/t/1/id/10709683",
+      "category": "Ondernemen",
+      "description": "De retailreus A.S. Watson uit Hongkong, bij ons bekend van de winkelketens Kruidvat en ICI Paris XL, wil nog dit jaar een formele aanvraag indienen voor een dubbele beursgang in Hongkong en Londen. Dat meldt het persbureau Bloomberg woensdag.",
+      "pubDate": "Wed, 16 Dec 2026 13:05:47 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:ChgfbfLDqLA914r5Cc2pKC&context=ONLINE&ratio=16/9&width=480&u=1797427263000"
+    },
+    {
+      "id": "10709633",
+      "title": "‘Tabaksgroep Imperial Brands verwerpt bod sectorgenoten’",
+      "link": "https://www.tijd.be/r/t/1/id/10709633",
+      "category": "Ondernemen",
+      "description": "De Britse tabaksgroep Imperial Brands heeft een eerste miljardenbod van haar sectorgenoten Altria en Japan Tobacco verworpen. Dat schrijven enkele media, waaronder de zakenkrant Financial Times en het persbureau Reuters.",
+      "pubDate": "Wed, 16 Dec 2026 09:17:15 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:4KIhY8SAaD08E8CN9_I3_9&context=ONLINE&ratio=16/9&width=480&u=1797414060000"
+    },
+    {
+      "id": "10709413",
+      "title": "Vlaanderen zet door met gasexit: afkoppelen van net wordt kosteloos",
+      "link": "https://www.tijd.be/r/t/1/id/10709413",
+      "category": "Ondernemen",
+      "description": "Vlaams minister van Energie Melissa Depraetere werkt verder aan de uitfasering van aardgas in Vlaanderen. Gezinnen die hun woning afkoppelen van het gasnet zullen daarvoor niet langer zelf 870 euro moeten ophoesten. Er komt ook een fonds om de gasexit te financieren.",
+      "pubDate": "Wed, 16 Dec 2026 04:00:00 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:2Ka3Nw6nqKEAVgOgTrGm1w&context=ONLINE&ratio=16/9&width=480&u=1797404361000"
+    },
+    {
+      "id": "10709622",
+      "title": "‘Meeste F-16’s voor Oekraïne staan aan de grond door onderhoudsachterstand in België’",
+      "link": "https://www.tijd.be/r/t/1/id/10709622",
+      "category": "Dossiers",
+      "description": "Van de ruim 40 F-16’s die Nederland en Denemarken aan Oekraïne hebben gegeven, vliegen er volgens de Nederlandse openbare omroep NOS nog geen tien. Ze worden onderhouden bij het Belgische Sabena, maar daar zou een grote achterstand zijn.",
+      "pubDate": "Wed, 16 Dec 2026 09:07:36 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:59Dy955mqMTBvn1QDn201U&context=ONLINE&ratio=16/9&width=480&u=1797431130000"
+    },
+    {
+      "id": "10709615",
+      "title": "‘VS en China gaan samenwerken in chipsector’",
+      "link": "https://www.tijd.be/r/t/1/id/10709615",
+      "category": "Politiek & Economie",
+      "description": "Volgens Chinese media gaan China en de Verenigde Staten samenwerken in de chipsector om er ‘een wederzijds voordeel’ uit te halen. Dat zouden presidenten Xi Jinping en Donald Trump besproken hebben in de marge van de G20-top.",
+      "pubDate": "Wed, 16 Dec 2026 06:07:30 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:Fxa4bleXKLy9nDjhN58W85&context=ONLINE&ratio=16/9&width=480&u=1797405521000"
+    },
+    {
+      "id": "10709026",
+      "title": "‘Banksy betreurt massale vervalsing van zijn werken’",
+      "link": "https://www.tijd.be/r/t/1/id/10709026",
+      "category": "Politiek & Economie",
+      "description": "Banksy vindt het zelf erg dat zijn kunst zo massaal wordt vervalst, maar het is onbegonnen werk om elk geval aan te vechten. Dat meldt de entourage van de wereldbekende Britse kunstenaar in een reactie op het internationale onderzoek dat De Tijd aanstuurde. Het probleem van valse kunst is zo groot dat ook de politiedienst Interpol ‘slechts het topje van de ijsberg’ aanpakt.",
+      "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:8iEdQFyp4Q6AFQk6IpUnKk&context=ONLINE&ratio=16/9&width=480&u=1797399201000"
+    },
+    {
+      "id": "10708832",
+      "title": "Kunstveilingen in opspraak: Vlaamse ondernemer hing bedrijfsgebouw vol valse Banksy’s",
+      "link": "https://www.tijd.be/r/t/1/id/10708832",
+      "category": "Politiek & Economie",
+      "description": "Een Limburgse bedrijfsleider die zijn kantoorgebouw decoreerde met een twintigtal valse Banksy-werken voelt zich misleid door de veilingwereld. De reacties van veilinghuizen en galeries in 25 landen, die wijzelf betrapten met namaak-Banksy’s, roepen inderdaad vragen op over praktijken in de sector.",
+      "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:F1rynXfSq0v98IIGhLbdHw&context=ONLINE&ratio=16/9&width=480&u=1797425932000"
+    },
+    {
+      "id": "10709430",
+      "title": "België roomt facturen af van buitenlandse zelfstandigen met sociale schulden",
+      "link": "https://www.tijd.be/r/t/1/id/10709430",
+      "category": "Politiek & Economie",
+      "description": "De federale regering roomt nu ook facturen af van buitenlandse zelfstandigen die in België actief zijn, maar hier geen sociale bijdragen betalen. In zes weken leverde het systeem al bijna 1,5 miljoen euro op.",
+      "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:4Ja3cusIKgS80w2wi6V4lr&context=ONLINE&ratio=16/9&width=480&u=1797414450000"
+    },
     {
       "id": "10709425",
       "title": "Beheerders KBC-pensioenfondsen: ‘Aanvullend pensioen moet krimp wettelijk pensioen opvangen’",
@@ -16,6 +148,39 @@
       "image": "https://images.tijd.be/view?iid=Elvis:5uRbM9OXaQ780k2UEePFaz&context=ONLINE&ratio=16/9&width=480&u=1797328404000"
     },
     {
+      "id": "10709700",
+      "title": "Cisco trekt donderdag stekker uit internetdienst in België, Cloudflare volgt in januari",
+      "link": "https://www.tijd.be/r/t/1/id/10709700",
+      "category": "Ondernemen",
+      "description": "Belgische gebruikers van de gratis internetdienst OpenDNS van Cisco dreigen vanaf donderdag geen websites of apps meer te kunnen laden. De Amerikaanse netwerkgigant trekt in ons land de stekker uit de dienst om een dwangsom te vermijden in een rechtszaak rond illegale voetbalstreams.",
+      "pubDate": "Wed, 16 Dec 2026 14:11:21 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:2RHFe_dSK3fADKaOMcUff-&context=ONLINE&ratio=16/9&width=480&u=1797432324000"
+    },
+    {
+      "id": "10709697",
+      "title": "Phishing: KBC voert vier uur bedenktijd in bij overschrijvingen naar nieuwe begunstigden",
+      "link": "https://www.tijd.be/r/t/1/id/10709697",
+      "category": "Netto",
+      "description": "In een poging om online fraude terug te drijven, zal KBC in het voorjaar van 2027 een betaling aan een nieuwe begunstigde automatisch vier uur uitstellen. Zo kan de klant nog ingrijpen als er iets niet klopt. De bank volgt daarbij het voorbeeld van Belfius en BNP Paribas Fortis.",
+      "pubDate": "Wed, 16 Dec 2026 13:30:00 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:7Qj2idwsKS49LG5sOK1gKO&context=ONLINE&ratio=16/9&width=480&u=1797431535000"
+    },
+    {
+      "id": "10709624",
+      "title": "Chemiegroep Tessenderlo ziet deal met Amerikaans Darling afspringen",
+      "link": "https://www.tijd.be/r/t/1/id/10709624",
+      "category": "Ondernemen",
+      "description": "Verrassende wending bij Tessenderlo Group: de geplande krachtenbundeling met het Amerikaanse Darling Ingredients gaat niet door.",
+      "pubDate": "Wed, 16 Dec 2026 07:58:26 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:5bcuxFI34wV8wi2roBwKcV&context=ONLINE&ratio=16/9&width=480&u=1797433824000"
+    },
+    {
       "id": "10709236",
       "title": "Ludovic Le Du (L&G): ‘Obligatiemarkten lenen zich van nature voor actief beheer’",
       "link": "https://www.tijd.be/r/t/1/id/10709236",
@@ -25,6 +190,94 @@
       "score": 2,
       "in_de7": false,
       "image": "https://images.tijd.be/view?iid=Elvis:DNMiC97jqUd92aA041trDc&context=ONLINE&ratio=16/9&width=480&u=1797328121000"
+    },
+    {
+      "id": "10709640",
+      "title": "Trumps G20 eindigt verdeeld, zonder grote doorbraak",
+      "link": "https://www.tijd.be/r/t/1/id/10709640",
+      "category": "Politiek & Economie",
+      "description": "De G20-top in Miami eindigde dinsdag zonder grote doorbraken. Onder het Amerikaanse voorzitterschap verdwenen Oekraïne en het klimaat uit de slotverklaring. Terwijl president Donald Trump inzette op bilaterale deals, zochten andere wereldleiders toenadering tot elkaar.",
+      "pubDate": "Wed, 16 Dec 2026 14:52:46 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:4dS7blc54wB8Oju00D34q-&context=ONLINE&ratio=16/9&width=480&u=1797433697000"
+    },
+    {
+      "id": "10709655",
+      "title": "Bozar ontving dit jaar 10.000 bezoekers meer dan in 2025",
+      "link": "https://www.tijd.be/r/t/1/id/10709655",
+      "category": "Cultuur",
+      "description": "Het Brusselse kunstencentrum Bozar ontving vorig jaar meer dan 761.000 bezoekers. Dat aantal stijgt al enkele jaren.",
+      "pubDate": "Wed, 16 Dec 2026 13:46:24 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:AulVMdFUaN4BBRWjU-ZTi_&context=ONLINE&ratio=16/9&width=480&u=1797428787000"
+    },
+    {
+      "id": "10709671",
+      "title": "Omstreden ondernemer en tv-ster Peter Gillis verkoopt ook Belgische vakantieparken",
+      "link": "https://www.tijd.be/r/t/1/id/10709671",
+      "category": "Ondernemen",
+      "description": "Peter Gillis, de omstreden Nederlandse ondernemer en tv-realityster, trekt zich behalve uit Nederland ook terug uit België. Hij wil zich met zijn vakantieparken focussen op Kroatië.",
+      "pubDate": "Wed, 16 Dec 2026 12:42:20 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:BfnlDxxUaFBBfuEZ5EjjSG&context=ONLINE&ratio=16/9&width=480&u=1797425730000"
+    },
+    {
+      "id": "10709600",
+      "title": "Decathlon gaat concurrentie met fietswinkelketens aan",
+      "link": "https://www.tijd.be/r/t/1/id/10709600",
+      "category": "Ondernemen",
+      "description": "De Franse sportmaterialenreus Decathlon gaat met de opening van een eigen fietswinkel in Gent de concurrentie aan met de bestaande fietswinkelketens.",
+      "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:EVWAgrAR4rZBQD9PAuZYMG&context=ONLINE&ratio=16/9&width=480&u=1797398971000"
+    },
+    {
+      "id": "10709668",
+      "title": "Handen af van het schuldbeheer",
+      "link": "https://www.tijd.be/r/t/1/id/10709668",
+      "category": "Opinie",
+      "description": "Dat de staat op kortere termijn gaat lenen, hoeft niet besteld te worden. Het gebeurt al, op het juiste moment en in de juiste dosis.",
+      "pubDate": "Wed, 16 Dec 2026 12:39:15 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:FvnL5etuK_zAD0WgTiZmfG&context=ONLINE&ratio=16/9&width=480&u=1797429920000"
+    },
+    {
+      "id": "10709619",
+      "title": "Frederik Anseel | Potje breken, potje betalen",
+      "link": "https://www.tijd.be/r/t/1/id/10709619",
+      "category": "Opinie",
+      "description": "We kunnen trots zijn dat we een van de beste ramenbeveiligers ter wereld hebben, maar het zou beter zijn als we de ramen niet moesten vervangen.",
+      "pubDate": "Wed, 16 Dec 2026 07:37:13 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:05o5qhs94A3AXKYbxEOQVP&context=ONLINE&ratio=16/9&width=480&u=1797429853000"
+    },
+    {
+      "id": "10708845",
+      "title": "Tijd voor feest: 3 horloges die in 2026 een belangrijke verjaardag vierden",
+      "link": "https://www.tijd.be/r/t/1/id/10708845",
+      "category": "Sabato",
+      "description": "Een horloge vertelt niet alleen de tijd, soms schrijft het ook geschiedenis. Sabato selecteert drie jubileumhorloges die hun verleden eren, maar vooral laten zien waarom ze vandaag de dag nog altijd relevant zijn.",
+      "pubDate": "Wed, 16 Dec 2026 05:45:39 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": null
+    },
+    {
+      "id": "10709648",
+      "title": "Vlaamse Belastingdienst verstrengt voorwaarden voor tijdelijk beding van aanwas",
+      "link": "https://www.tijd.be/r/t/1/id/10709648",
+      "category": "Netto",
+      "description": "Bij een tijdelijk beding van aanwas met stilzwijgende verlenging kan de gezondheidstoestand van de partijen voortaan bij elke verlenging een rol spelen in de fiscale beoordeling. Dat blijkt uit een nieuw standpunt dat de Vlaamse Belastingdienst dinsdag publiceerde.",
+      "pubDate": "Wed, 16 Dec 2026 10:27:46 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": null
     },
     {
       "id": "10709237",
@@ -47,6 +300,39 @@
       "score": 1,
       "in_de7": false,
       "image": "https://images.tijd.be/view?iid=Elvis:5hEOwmvdaZYAvCy5QWA6St&context=ONLINE&ratio=16/9&width=480&u=1797325809000"
+    },
+    {
+      "id": "10709659",
+      "title": "Zelfs in hun val gijzelen de Arizona-partijen elkaar: verkiezingen in januari onwaarschijnlijk",
+      "link": "https://www.tijd.be/r/t/1/id/10709659",
+      "category": "Politiek & Economie",
+      "description": "De N-VA beslist of we naar vervroegde verkiezingen gaan. Maar de andere Arizona-partijen beslissen of de N-VA de deur naar een staatshervorming mag openen. En dus is er een tactisch spel gaande, waarvan donderdag de openingszet van premier Bart De Wever wordt verwacht.",
+      "pubDate": "Wed, 16 Dec 2026 13:32:34 GMT",
+      "score": 1,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:EzNX9H3P4_y8vpko-ETZjg&context=ONLINE&ratio=16/9&width=480&u=1797431468000"
+    },
+    {
+      "id": "10709692",
+      "title": "Donderdag, klokslag 12u: livechat over Colruyt, Tessenderlo, Nvidia en meer",
+      "link": "https://www.tijd.be/r/t/1/id/10709692",
+      "category": "Markten Live",
+      "description": "Onze experts Kurt Vansteeland (De Tijd) en Geert Smet (De Belegger) beantwoorden donderdag om 12 uur uw beleggersvragen in onze livechat over de markten.",
+      "pubDate": "Wed, 16 Dec 2026 13:02:40 GMT",
+      "score": 0,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:2lHJeLEVK-H83yK5n6nro3&context=ONLINE&ratio=16/9&width=480&u=1797426163000"
+    },
+    {
+      "id": "10709607",
+      "title": "Beleggersagenda van donderdag 17 december: kerstboodschap uit Frankfurt",
+      "link": "https://www.tijd.be/r/t/1/id/10709607",
+      "category": "Markten Live",
+      "description": "De ECB verhoogt donderdag zo goed als zeker de rente een derde keer in 2026, maar belangrijker is de boodschap voor 2027.",
+      "pubDate": "Wed, 16 Dec 2026 13:01:02 GMT",
+      "score": 0,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:4aXTAkN7q7g9Bvx_iWfnYu&context=ONLINE&ratio=16/9&width=480&u=1797400998000"
     }
   ]
 }
