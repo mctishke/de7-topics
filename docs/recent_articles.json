@@ -1,6 +1,127 @@
 {
   "articles": [
     {
+      "id": "10709865",
+      "title": "Droom van breed inzetbaar kankervaccin komt dichterbij, Moderna klimt bijna 10 procent",
+      "link": "https://www.tijd.be/r/t/1/id/10709865",
+      "category": "Markten Live",
+      "description": "De Amerikaanse farmabedrijven Moderna en Merck boeken opnieuw veelbelovende resultaten met hun kankervaccin op maat van de individuele patiënt. Nadat de technologie eerder haar nut heeft bewezen bij huidkanker, zijn er nu ook bemoedigende signalen bij blaaskanker.",
+      "pubDate": "Thu, 17 Dec 2026 21:16:23 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:2TEsceNGKpC9Gnv2zPEUfV&context=ONLINE&ratio=16/9&width=480&u=1797542338000"
+    },
+    {
+      "id": "10709933",
+      "title": "Nasdaq spurt 4 procent hoger nu Nvidia fors herstelt",
+      "link": "https://www.tijd.be/r/t/1/id/10709933",
+      "category": "Markten Live",
+      "description": "Het vertrouwen in artificiële intelligentie (AI) keert terug op Wall Street. Koopjesjagers jagen Nvidia na de recente koersval ruim 10 procent hoger en stuwen ook de brede markt vooruit.",
+      "pubDate": "Thu, 17 Dec 2026 20:24:22 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:CCz968PBaLI928qvRoBkL2&context=ONLINE&ratio=16/9&width=480&u=1797539068000"
+    },
+    {
+      "id": "10709927",
+      "title": "Marc Coucke plant nieuw avonturenpark in Knokke-Heist",
+      "link": "https://www.tijd.be/r/t/1/id/10709927",
+      "category": "Ondernemen",
+      "description": "KAHA Adventure: dat is de naam van een nieuw avonturenpark dat investeerder Marc Coucke in Knokke-Heist wil bouwen. Hij kreeg donderdag groen licht van de gemeenteraad.",
+      "pubDate": "Thu, 17 Dec 2026 20:12:02 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:7Pq-mMpQ4CD9cpsjQ4q5Qd&context=ONLINE&ratio=16/9&width=480&u=1797538326000"
+    },
+    {
+      "id": "10709864",
+      "title": "Nergens zonder weg in Dottignies/Dottenijs",
+      "link": "https://www.tijd.be/r/t/1/id/10709864",
+      "category": "Dossiers",
+      "description": "Verdwalend in eigen land kijkt Rik Van Puymbroeck naar wat verwondert en soms overdondert.",
+      "pubDate": "Thu, 17 Dec 2026 19:30:00 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:ErkORwvT48vABWMqCTNHKb&context=ONLINE&ratio=16/9&width=480&u=1797536354000"
+    },
+    {
+      "id": "10709798",
+      "title": "Factuurplatform Doccle trekt naar Duitsland",
+      "link": "https://www.tijd.be/r/t/1/id/10709798",
+      "category": "Ondernemen",
+      "description": "Terwijl Doccle in eigen land sterk aan het groeien is, maakt het zich op om actief te worden in Duitsland, de grootste Europese markt. Het administratie- en facturatieplatform mikt er vooral op zelfstandigen en kmo’s.",
+      "pubDate": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:2KMYqDenqe6B7g0U8mpE_W&context=ONLINE&ratio=16/9&width=480&u=1797535808000"
+    },
+    {
+      "id": "10709841",
+      "title": "Staat aanval op VN-post beoogde toenadering tussen Israël en Syrië in de weg?",
+      "link": "https://www.tijd.be/r/t/1/id/10709841",
+      "category": "Dossiers",
+      "description": "Na de dodelijke beschieting van de VN-missie in Syrië stijgt de druk op Israël. De VS duwen beide landen naar een veiligheidsakkoord: ‘Een tragisch incident mag dit niet tenietdoen.’",
+      "pubDate": "Thu, 17 Dec 2026 18:49:14 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:6s16uiG34sZ8OZynGGyAmg&context=ONLINE&ratio=16/9&width=480&u=1797535798000"
+    },
+    {
+      "id": "10709862",
+      "title": "ECB verhoogt rente voor derde keer om hardnekkige inflatie te bestrijden",
+      "link": "https://www.tijd.be/r/t/1/id/10709862",
+      "category": "Markten Live",
+      "description": "De Europese Centrale Bank (ECB) heeft opnieuw de rente opgetrokken, omdat de inflatievooruitzichten zijn verslechterd. Een extra renteverhoging volgend jaar blijft mogelijk, maar is niet zeker.",
+      "pubDate": "Thu, 17 Dec 2026 18:36:45 GMT",
+      "score": 0,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:8hrnprR1q2tBVqsJ2aU0Ql&context=ONLINE&ratio=16/9&width=480&u=1797532605000"
+    },
+    {
+      "id": "10709880",
+      "title": "Twee techreuzen stoppen met internetdiensten in België: hoe vermijdt u dat websites en apps niet meer laden?",
+      "link": "https://www.tijd.be/r/t/1/id/10709880",
+      "category": "Netto",
+      "description": "De twee Amerikaanse techbedrijven Cisco en Cloudflare stoppen in België met een gratis internetdienst die websites en apps laadt. Ook wie zich er niet van bewust is dat hij die diensten gebruikt, kan in de problemen komen. Hoe weet u of u getroffen bent?",
+      "pubDate": "Thu, 17 Dec 2026 18:27:31 GMT",
+      "score": 1,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:34Wzzhwx4ir9YZYmZqkyNz&context=ONLINE&ratio=16/9&width=480&u=1797537222000"
+    },
+    {
+      "id": "10709908",
+      "title": "Nvidia-affaire: Lutnick schuift verantwoordelijkheid voor lakse exportcontroles voor AI-chips door",
+      "link": "https://www.tijd.be/r/t/1/id/10709908",
+      "category": "Markten Live",
+      "description": "Amerikaans minister van Handel Howard Lutnick is stevig aan de tand gevoeld tijdens een hoorzitting in de Senaat over de zaak-Nvidia. Lutnick gaf vooral anderen de schuld van de lakse exportcontroles op AI-chips: van de regering-Biden tot collega-ministers.",
+      "pubDate": "Thu, 17 Dec 2026 17:48:03 GMT",
+      "score": -1,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:CFnrpZj-KWsB1MPDGX1tQx&context=ONLINE&ratio=16/9&width=480&u=1797529686000"
+    },
+    {
+      "id": "10709913",
+      "title": "Vooruit blokt bestelling elf extra F-35’s af: ‘Dat gaat niet in lopende zaken’",
+      "link": "https://www.tijd.be/r/t/1/id/10709913",
+      "category": "Politiek & Economie",
+      "description": "Vooruit-vicepremier Frank Vandenbroucke zal op de laatste bijeenkomst van het kernkabinet voor de kerstvakantie niet instemmen met de geplande bestelling van elf bijkomende F-35’s. ‘Als de premier zijn regering laat vallen, kan je dat soort beslissingen niet meer nemen.’",
+      "pubDate": "Thu, 17 Dec 2026 17:44:06 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:AHuOGkHyaSxBWuB_HFOqib&context=ONLINE&ratio=16/9&width=480&u=1797531440000"
+    },
+    {
+      "id": "10709918",
+      "title": "VS verbieden import van alle Chinese auto’s voor 15 jaar",
+      "link": "https://www.tijd.be/r/t/1/id/10709918",
+      "category": "Politiek & Economie",
+      "description": "Terwijl Chinese auto’s in Europa steeds meer alomtegenwoordig worden in het straatbeeld, leggen de Verenigde Staten een verbod op de import ervan voor de komende 15 jaar op.",
+      "pubDate": "Thu, 17 Dec 2026 17:22:57 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:8jPrjQDl4KhAEvFmbjsqOD&context=ONLINE&ratio=16/9&width=480&u=1797536904000"
+    },
+    {
       "id": "10709902",
       "title": "Nettomigratie in Verenigde Staten op historisch laagtepunt",
       "link": "https://www.tijd.be/r/t/1/id/10709902",
@@ -1103,7 +1224,7 @@
       "category": "Ondernemen",
       "description": "De Indiase premier Narendra Modi landt woensdag in Brussel om zijn handtekening te zetten onder wat Europa als ‘de moeder aller akkoorden’ heeft omschreven. Het moet de Europese export naar de enorme markt in zijn land in vijf jaar verdubbelen. Dat kan ons land ‘honderden tot duizenden jobs’ opleveren.",
       "pubDate": "Tue, 15 Dec 2026 17:17:52 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:6T8MF1APqjtAeYffbmktct&context=ONLINE&ratio=16/9&width=480&u=1797362754000"
     },
     {
       "id": "10709582",
@@ -1112,7 +1233,7 @@
       "category": "Ondernemen",
       "description": "Saar Debrouwere krijgt bij het Franse luxemerk Louis Vuitton de volledige prêt-à-porter-kledinglijnen en de schoenen onder zich. Daarmee schuift de Gullegemse verder op in de hiërarchie van LVMH, het grootste luxeconcern ter wereld.",
       "pubDate": "Tue, 15 Dec 2026 17:06:48 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:BNPUFtLd43nBDJG-Pon4me&context=ONLINE&ratio=16/9&width=480&u=1797400600000"
     },
     {
       "id": "10675658",
@@ -1121,7 +1242,7 @@
       "category": "Sabato",
       "description": "Op zoek naar een goed hotel in Parijs? Dit zijn de favoriete hotels van onze correspondenten die de stad door en door kennen.",
       "pubDate": "Tue, 15 Dec 2026 16:22:18 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:AUKpzb2iqpI8erQCZ6Otrr&context=ONLINE&ratio=16/9&width=480&u=1797417325000"
     },
     {
       "id": "10709493",
@@ -1139,7 +1260,7 @@
       "category": "Ondernemen",
       "description": "De cosmeticareus L’Oréal en de brillenfabrikant EssilorLuxottica staan op het punt om een belang van 15 procent te nemen in Armani. De Italiaanse modegroep wordt daarbij gewaardeerd op 5,3 miljard euro.",
       "pubDate": "Tue, 15 Dec 2026 15:38:04 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:4TJ411WU4pL9BilofjocpG&context=ONLINE&ratio=16/9&width=480&u=1797358053000"
     },
     {
       "id": "10709494",
@@ -1148,7 +1269,7 @@
       "category": "Ondernemen",
       "description": "Floreal Holidays, een vzw gelieerd aan de socialistische vakbond ABVV, sluit een camping in de Kempen. De aanbieder van vakanties lijdt zware verliezen in zijn Belgische domeinen.",
       "pubDate": "Tue, 15 Dec 2026 15:32:18 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:9JZ7QqxRqIzAteFRq16hXX&context=ONLINE&ratio=16/9&width=480&u=1797366228000"
     },
     {
       "id": "10709528",
@@ -1157,7 +1278,7 @@
       "category": "Cultuur",
       "description": "Het uitbundige historische drama ‘La bola negra’ volgt drie homoseksuele personages in evenveel episodes uit de Spaanse geschiedenis. In mei werd de film bekroond voor de beste regie in Cannes.",
       "pubDate": "Tue, 15 Dec 2026 13:31:00 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:DECySs-i43R8NvoXt3JKFi&context=ONLINE&ratio=16/9&width=480&u=1797352840000"
     },
     {
       "id": "10709518",
@@ -1166,7 +1287,7 @@
       "category": "Cultuur",
       "description": "Tien jaar van zijn leven heeft de Frans-Canadese regisseur Denis Villeneuve opgeofferd aan zijn grote droom: de gevierde scifiroman ‘Dune’ verfilmen. ‘Dune: Part Three’ ziet er opnieuw fantastisch uit, maar is toch te zelden het memorabele slotluik dat de trilogie had verdiend.",
       "pubDate": "Tue, 15 Dec 2026 13:21:31 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:8MNoz2hXKh8BodfMTL2S5_&context=ONLINE&ratio=16/9&width=480&u=1797352813000"
     },
     {
       "id": "10709513",
@@ -1175,7 +1296,7 @@
       "category": "Politiek & Economie",
       "description": "De N-VA, de MR, Les Engagés en CD&V hebben een resolutie klaar die het premier Bart De Wever mogelijk maakt om – ondanks zijn ontslag – verder te onderhandelen met Engie over de overname van diens kerncentrales. Vooruit gaat die resolutie steunen, verneemt De Tijd.",
       "pubDate": "Tue, 15 Dec 2026 12:51:25 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:60Dc4GahaVo8GSUSNBYYPw&context=ONLINE&ratio=16/9&width=480&u=1797362217000"
     },
     {
       "id": "10709511",
@@ -1184,7 +1305,7 @@
       "category": "Opinie",
       "description": "De krant biedt dezer dagen heel wat inspiratie voor wie nog op zoek is naar een dystopisch kerstcadeau.",
       "pubDate": "Tue, 15 Dec 2026 12:27:10 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:ESNlYdbHKH88AebD3Pj1p1&context=ONLINE&ratio=16/9&width=480&u=1797349292000"
     },
     {
       "id": "10709432",
@@ -1193,7 +1314,7 @@
       "category": "Netto",
       "description": "Ons land telt sinds 2020 bijna de helft minder erkende syndici. Die daling staat in schril contrast met de nood aan professionele syndici: in dezelfde periode steeg het aantal appartementsgebouwen met bijna 20 procent.",
       "pubDate": "Tue, 15 Dec 2026 12:18:38 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:1HBaXYe_4pT8TmfwjqpaHl&context=ONLINE&ratio=16/9&width=480&u=1797350084000"
     },
     {
       "id": "10709341",
@@ -1202,7 +1323,7 @@
       "category": "Netto",
       "description": "Sinds dinsdag toont Mypension nu ook wanneer iemand met vervroegd pensioen kan zonder aan de pensioenmalus onderworpen te worden.",
       "pubDate": "Tue, 15 Dec 2026 12:14:26 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:1nYjZOCuKzWBu2t6OhyyWw&context=ONLINE&ratio=16/9&width=480&u=1797351255000"
     },
     {
       "id": "10709357",
@@ -1211,7 +1332,7 @@
       "category": "Opinie",
       "description": "De crisis, de twaalfden, het akkoord: het komt allemaal terug.",
       "pubDate": "Tue, 15 Dec 2026 10:47:15 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:30IFdzRTaw79RPU8czqbeY&context=ONLINE&ratio=16/9&width=480&u=1797349318000"
     },
     {
       "id": "10709468",
@@ -1220,7 +1341,7 @@
       "category": "Politiek & Economie",
       "description": "De eerste dag van de G20-top in Donald Trumps golfresort werd overschaduwd door de toespraak van de Russische president Vladimir Poetin, die de oorlog in Oekraïne met vuur verdedigde. Maar in de marge sloot de Amerikaanse president ook deals over Amerikaanse landbouwproducten, gevechtsvliegtuigen en lagere tarieven.",
       "pubDate": "Tue, 15 Dec 2026 10:22:48 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:CsEFEubkK4a8-ttZsfjmuA&context=ONLINE&ratio=16/9&width=480&u=1797365361000"
     },
     {
       "id": "10709420",
@@ -1229,7 +1350,7 @@
       "category": "Opinie",
       "description": "Liever dan ijverig verborgen schatten in eigen land te zoeken, trok Kanal-CEO Yves Goldstein naar het Centre Pompidou in Parijs.",
       "pubDate": "Tue, 15 Dec 2026 08:16:00 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:EeXJhtLz4o_8ABZsUy1qUV&context=ONLINE&ratio=16/9&width=480&u=1797361022000"
     },
     {
       "id": "10709360",
@@ -1238,7 +1359,7 @@
       "category": "Netto",
       "description": "In het parlement is onlangs een wetsontwerp goedgekeurd dat de fiscus vanaf 2028 vrijwel meteen inzicht geeft in alle elektronische facturen tussen ondernemingen. Wat houdt die e-reporting in?",
       "pubDate": "Tue, 15 Dec 2026 08:08:34 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:28wrkX0HqGXBEAT2kCYbr2&context=ONLINE&ratio=16/9&width=480&u=1797322118000"
     },
     {
       "id": "10709459",
@@ -2261,7 +2382,7 @@
       "category": "Ondernemen",
       "description": "Tien jaar na het fiasco krijgt Fyre Festival een tweede kans, in Fiji en zonder de wegens fraude veroordeelde oprichter Billy McFarland. Festivalproducer Andy King, die door de Netflix-documentaire over de flop uitgroeide tot een internetfenomeen, is uit op eerherstel.",
       "pubDate": "Thu, 10 Dec 2026 17:48:31 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:ApkXM-4JKuI8uL_bxSNwmT&context=ONLINE&ratio=16/9&width=480&u=1796927387000"
     },
     {
       "id": "10709047",
