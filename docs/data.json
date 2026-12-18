@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:32:52.679366+00:00",
+  "generated_at": "2026-12-18T20:47:41.859898+00:00",
   "date": "2026-12-18",
   "de7_title": "Battle van de AI-agenten | Londen, kersthoofdstad  | Harry Pottermania | Kamp Fly voor ondernemers",
   "de7_matched_count": 2,
@@ -126,6 +126,28 @@
       "image": "https://images.tijd.be/view?iid=Elvis:BvQ1ipvYKV29felLg0pzUV&context=ONLINE&ratio=16/9&width=480&u=1797608046000"
     },
     {
+      "id": "10710094",
+      "title": "Nieuwe bazen of niet, er rollen nog jaren Volvo’s van de Gentse band",
+      "link": "https://www.tijd.be/r/t/1/id/10710094",
+      "category": "Ondernemen",
+      "description": "De Gentse Volvo-fabriek verandert van eigenaar en zal de komende jaren stap voor stap ook auto’s maken van andere merken uit de Chinese Geely-stal. Maar voor de eerste Geely arriveert, komt er nog een nieuwe, compacte Volvo naar de fabriek.",
+      "pubDate": "Fri, 18 Dec 2026 20:32:05 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": null
+    },
+    {
+      "id": "10710081",
+      "title": "Peiling: Vlaams Belang en Vooruit spinnen garen bij regeringsval",
+      "link": "https://www.tijd.be/r/t/1/id/10710081",
+      "category": "Politiek & Economie",
+      "description": "Mochten het vandaag verkiezingen zijn, dan zou het Vlaams Belang een onwaarschijnlijke 30 procent halen. De enige andere winnaar van de val van de regering-De Wever is Vooruit. Anders dreigt onder de kiesdrempel te verdwijnen, volgens een nieuwe peiling van Het Laatste Nieuws.",
+      "pubDate": "Fri, 18 Dec 2026 18:03:00 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": null
+    },
+    {
       "id": "10709936",
       "title": "Ontslagnemende regering haalt op valreep stukje complexiteit uit meerwaardebelasting",
       "link": "https://www.tijd.be/r/t/1/id/10709936",
@@ -190,6 +212,17 @@
       "score": 3,
       "in_de7": false,
       "image": "https://images.tijd.be/view?iid=Elvis:F5UifMJBKm995l7bbmJybZ&context=ONLINE&ratio=16/9&width=480&u=1797598854000"
+    },
+    {
+      "id": "10710082",
+      "title": "Duitsland, Frankrijk en Italië sluiten auto- en industriedeal, rest van Europa volgt niet",
+      "link": "https://www.tijd.be/r/t/1/id/10710082",
+      "category": "Politiek & Economie",
+      "description": "De Europese landen hebben nog steeds geen akkoord gevonden over het reddingsplan voor de industrie en over de versoepeling van de uitstootnormen voor personenwagens. Een deal die de ‘grote drie’ Duitsland, Frankrijk en Italië sloten, wekt vooral ergernis op.",
+      "pubDate": "Fri, 18 Dec 2026 17:58:29 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": null
     },
     {
       "id": "10709976",
@@ -410,39 +443,6 @@
       "score": 2,
       "in_de7": false,
       "image": "https://images.tijd.be/view?iid=Elvis:ChiT-WHW4cN9Z5GARZXfVG&context=ONLINE&ratio=16/9&width=480&u=1797604796000"
-    },
-    {
-      "id": "10710024",
-      "title": "Cartooneske ontsnapping legt falende controles door tekort gevangenispersoneel bloot",
-      "link": "https://www.tijd.be/r/t/1/id/10710024",
-      "category": "Politiek & Economie",
-      "description": "Een nieuwe bizarre ontsnapping, dit keer uit de gevangenis van Bergen, doet de vakbonden steigeren. De hele gevangenissector klaagt al jaren de wantoestanden aan. ‘Nu is het een ontsnapping, straks een gijzeling of een dode.’",
-      "pubDate": "Fri, 18 Dec 2026 15:13:01 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:DnDvY1FMquJADxZ_o2I1wB&context=ONLINE&ratio=16/9&width=480&u=1797607257000"
-    },
-    {
-      "id": "10709951",
-      "title": "De richtlijn door Rik Van Cauwelaert | De grimmige kiezer",
-      "link": "https://www.tijd.be/r/t/1/id/10709951",
-      "category": "Opinie",
-      "description": "De regering rond premier Bart De Wever is niet gevallen, ze is ingestort. Begin 2027 volgen wellicht federale verkiezingen. De kiescampagne zal draaien rond die ene vraag: hoe kan het land overeind worden gehouden? En het is bekend: geldgebrek is een drastische hervormer.",
-      "pubDate": "Fri, 18 Dec 2026 14:01:36 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:ErhT0tvzaZq8ZucZW_TqH7&context=ONLINE&ratio=16/9&width=480&u=1797611583000"
-    },
-    {
-      "id": "10709980",
-      "title": "Zeker 14 migranten dood bij schipbreuk in Lampedusa",
-      "link": "https://www.tijd.be/r/t/1/id/10709980",
-      "category": "Politiek & Economie",
-      "description": "Op het Italiaanse eiland Lampedusa kostte een schipbreuk van een rubberboot aan 14 mensen het leven. Zeker 32 andere mensen raakten gewond. De kustwacht zoekt naar overige vermisten.",
-      "pubDate": "Fri, 18 Dec 2026 11:15:41 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:3IYyTs1ZahX8iBsiF2xNZO&context=ONLINE&ratio=16/9&width=480&u=1797592544000"
     }
   ]
 }
