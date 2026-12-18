@@ -1,6 +1,193 @@
 {
   "articles": [
     {
+      "id": "10709963",
+      "title": "Helft toekomstige gepensioneerden ziet vroegste pensioendatum wijzigen door hervorming",
+      "link": "https://www.tijd.be/r/t/1/id/10709963",
+      "category": "Netto",
+      "description": "Voor 44 procent van de toekomstige gepensioneerden is de vroegste pensioendatum gewijzigd door de pensioenhervorming. Doorgaans gaat het om een verschuiving van één tot twee maanden. Dat blijkt uit een onderzoek van PensionStat.be.",
+      "pubDate": "Fri, 18 Dec 2026 10:41:05 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:9UoVzE-taOoASdHxUrJJ1c&context=ONLINE&ratio=16/9&width=480&u=1797586325000"
+    },
+    {
+      "id": "10709976",
+      "title": "Het gaat goed met de jeugd van tegenwoordig",
+      "link": "https://www.tijd.be/r/t/1/id/10709976",
+      "category": "Opinie",
+      "description": "Tussen alle onheilsberichten en maatschappelijke spanningen door groeit een generatie op die ons wel eens zou kunnen verrassen.",
+      "pubDate": "Fri, 18 Dec 2026 10:28:09 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:C70VPgLg48N8gc0zvnZYot&context=ONLINE&ratio=16/9&width=480&u=1797589696000"
+    },
+    {
+      "id": "10709982",
+      "title": "Red Bull investeert 250 miljoen in nieuwe fabriek op terrein Ford Genk",
+      "link": "https://www.tijd.be/r/t/1/id/10709982",
+      "category": "Ondernemen",
+      "description": "De Oostenrijkse drankengigant Red Bull gaat zijn Europees productie- en logistiek centrum vestigen op de site van het voormalige Ford Genk. Aan de bouw ervan hangt een prijskaartje van 250 miljoen euro. De fabriek zou goed zijn voor 200 jobs.",
+      "pubDate": "Fri, 18 Dec 2026 10:27:41 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:7JrCFR7x47F9vtG9WItxVY&context=ONLINE&ratio=16/9&width=480&u=1797590109000"
+    },
+    {
+      "id": "10709975",
+      "title": "Mineralenreus Sibelco haalt nieuwe CEO bij kalkgroep Lhoist",
+      "link": "https://www.tijd.be/r/t/1/id/10709975",
+      "category": "Ondernemen",
+      "description": "Mineralenreus Sibelco, een van de miljardenbedrijven van de zakenfamilie Emsens, krijgt na ruim zes jaar een nieuwe CEO. Cedric de Vicq, die overkomt van kalkgroep Lhoist, volgt Hilmar Rode op.",
+      "pubDate": "Fri, 18 Dec 2026 10:07:50 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:2sgucLtwa6HBmMiF-XmYZg&context=ONLINE&ratio=16/9&width=480&u=1797590536000"
+    },
+    {
+      "id": "10709380",
+      "title": "Over de vloer | Aanwerven, klein blijven of freelancers?",
+      "link": "https://www.tijd.be/r/t/1/id/10709380",
+      "category": "Opinie",
+      "description": "Is een werknemer in loondienst nog de beste investering van je loonbudget? Niet voor alles.",
+      "pubDate": "Fri, 18 Dec 2026 09:45:48 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://www.tijd.be/tijd/logo-big.png"
+    },
+    {
+      "id": "10709658",
+      "title": "Tip van de accountant: ‘Neem tijdig een fiscale foto van uw vennootschap’",
+      "link": "https://www.tijd.be/r/t/1/id/10709658",
+      "category": "Netto",
+      "description": "Wat was uw vennootschap op 31 december 2025 waard? Nu het eerste jaar van de nieuwe meerwaardebelasting op zijn einde loopt en u als ondernemer de balans opmaakt, verdient ook die vraag uw aandacht. Wacht niet tot u verkoopplannen hebt: wie niets doet, riskeert later belast te worden op een hogere meerwaarde dan nodig.",
+      "pubDate": "Fri, 18 Dec 2026 09:42:10 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:3uulrV644XgBGDcIE7VrrF&context=ONLINE&ratio=16/9&width=480&u=1797586934000"
+    },
+    {
+      "id": "10708811",
+      "title": "Zorgvolmacht niet altijd bruikbaar voor buitenlandse vakantiewoning",
+      "link": "https://www.tijd.be/r/t/1/id/10708811",
+      "category": "Netto",
+      "description": "Door nieuwe Europese wetgeving wordt het vanaf 2029 gemakkelijker om een Belgische zorgvolmacht te gebruiken om een buitenlandse vakantiewoning te schenken of te verkopen. Maar in de tussentijd kunt u het best zelf in een vangnet voorzien.",
+      "pubDate": "Fri, 18 Dec 2026 09:41:50 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:5lZEYGUjaICBgB45J3xgPS&context=ONLINE&ratio=16/9&width=480&u=1797586915000"
+    },
+    {
+      "id": "10709936",
+      "title": "Ontslagnemende regering haalt op valreep stukje complexiteit uit meerwaardebelasting",
+      "link": "https://www.tijd.be/r/t/1/id/10709936",
+      "category": "Dossiers",
+      "description": "Wisselkoersmeerwaarden gerealiseerd op cashrekeningen in vreemde munt vallen niet onder de meerwaardebelasting. Verder krijgen sommige rechtspersonen zoals vzw’s meer tijd om de taks te betalen. Beide maatregelen kregen afgelopen nacht groen licht in het parlement.",
+      "pubDate": "Fri, 18 Dec 2026 08:33:59 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:AmPYXOfW4on8dxDLfxFKLT&context=ONLINE&ratio=16/9&width=480&u=1797587849000"
+    },
+    {
+      "id": "10709520",
+      "title": "We zijn op pad om onszelf te vervangen",
+      "link": "https://www.tijd.be/r/t/1/id/10709520",
+      "category": "Opinie",
+      "description": "Hoe geavanceerder onze technologieën, hoe meer we al onze vaardigheden kunnen automatiseren, hoe minder vaardigheden overblijven en hoe vollediger we onszelf uiteindelijk kunnen vervangen.",
+      "pubDate": "Fri, 18 Dec 2026 08:20:00 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:B5klm_FbK6h9P9R6sypq04&context=ONLINE&ratio=16/9&width=480&u=1797589857000"
+    },
+    {
+      "id": "10709957",
+      "title": "Campine verhoogt winstprognose, maar is voorzichtig voor 2027",
+      "link": "https://www.tijd.be/r/t/1/id/10709957",
+      "category": "Ondernemen",
+      "description": "Campine verhoogt zijn ebitda-prognose met 5 miljoen euro en rekent nu op 70 miljoen euro. 2027 lijkt niet gemakkelijk te worden met ‘toenemende concurrentie en hogere kosten’.",
+      "pubDate": "Fri, 18 Dec 2026 08:05:32 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:6tG4lwgvKKv8hlnM7xlF-m&context=ONLINE&ratio=16/9&width=480&u=1797586582000"
+    },
+    {
+      "id": "10709955",
+      "title": "Onderzoek naar diefstal van Nvidia-chips in Taiwan",
+      "link": "https://www.tijd.be/r/t/1/id/10709955",
+      "category": "Ondernemen",
+      "description": "Personeelsleden van Foxconn zouden Nvidia-chips hebben gestolen om ze illegaal te verkopen in Hongkong en China. Er loopt een onderzoek.",
+      "pubDate": "Fri, 18 Dec 2026 07:59:20 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:Bmg8zL45aGpBQHXvHd0lex&context=ONLINE&ratio=16/9&width=480&u=1797580764000"
+    },
+    {
+      "id": "10709945",
+      "title": "Novo blaast strijd tegen obesitas weer leven in met nieuw medicijn Glemway",
+      "link": "https://www.tijd.be/r/t/1/id/10709945",
+      "category": "Ondernemen",
+      "description": "Farmabedrijf Novo heeft groen licht gekregen voor de lancering van een nieuw obesitasmedicijn in de Verenigde Staten. Dat is een opsteker in de strijd om marktaandeel tegen concurrent Eli Lilly.",
+      "pubDate": "Fri, 18 Dec 2026 06:40:45 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:2sajZGPgKFFAUEVlM3xVTq&context=ONLINE&ratio=16/9&width=480&u=1797576049000"
+    },
+    {
+      "id": "10555030",
+      "title": "Hoe pakt u de financiën van uw zaak aan?",
+      "link": "https://www.tijd.be/r/t/1/id/10555030",
+      "category": "Netto",
+      "description": "We zoeken zelfstandigen, vrije beroepers en ondernemers die hun verhaal willen delen.",
+      "pubDate": "Fri, 18 Dec 2026 06:00:00 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:CybwXlHx41HAgbWAKX56xL&context=ONLINE&ratio=16/9&width=480&u=1797580658000"
+    },
+    {
+      "id": "10709145",
+      "title": "Onze recensent ging eten bij restaurant Comme chez Soi in Brussel: hoe gaat een icoon zijn 101ste levensjaar in?",
+      "link": "https://www.tijd.be/r/t/1/id/10709145",
+      "category": "Sabato",
+      "description": "Hoe gaat een icoon zijn 101ste levensjaar in? Onze culinair recensent proefde bij restaurant Comme chez Soi in Brussel een gemengd verhaal van nostalgie en hedendaagse gastronomie.",
+      "pubDate": "Fri, 18 Dec 2026 05:45:28 GMT",
+      "score": 1,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:AgOETAEHKMO8N9xyF62hKm&context=ONLINE&ratio=16/9&width=480&u=1796986083000"
+    },
+    {
+      "id": "10709634",
+      "title": "Beobank-topman mikt op forse groeispurt: ‘Alle investeringen uit het verleden gaan nu renderen’",
+      "link": "https://www.tijd.be/r/t/1/id/10709634",
+      "category": "Ondernemen",
+      "description": "Het Belgische Beobank verwacht binnen drie jaar over het miljoen klanten en een half miljard euro omzet te kunnen springen nadat het de voorbije jaren achter de schermen aan de organisatie heeft gesleuteld. ‘Wij duwen onze klanten niet in de richting van digitalisering, maar laten de keuze aan hen.’",
+      "pubDate": "Fri, 18 Dec 2026 04:01:48 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:C25RLb4JqyS8OJGHTbVgVk&context=ONLINE&ratio=16/9&width=480&u=1797540988000"
+    },
+    {
+      "id": "10698594",
+      "title": "Telewerk is heilig huisje voor personeel, en toch perken steeds meer bedrijven het in",
+      "link": "https://www.tijd.be/r/t/1/id/10698594",
+      "category": "Ondernemen",
+      "description": "Maersk, Axa, Mondelez: er gaat geen week voorbij of er is wel een bedrijf in ons land dat aan de thuiswerkregeling morrelt, vaak met hoogoplopende discussies tot gevolg. ‘Maar verrassend genoeg leidt thuiswerken niet vanzelf tot een betere werk-privébalans of meer productiviteit.’",
+      "pubDate": "Fri, 18 Dec 2026 04:00:00 GMT",
+      "score": 13,
+      "in_de7": true,
+      "image": "https://images.tijd.be/view?iid=Elvis:BEKhZWXBqC094rsX3XHVUe&context=ONLINE&ratio=16/9&width=480&u=1797584281000"
+    },
+    {
+      "id": "10709909",
+      "title": "Laagste aantal windmolens geïnstalleerd in Vlaanderen sinds 2010",
+      "link": "https://www.tijd.be/r/t/1/id/10709909",
+      "category": "Ondernemen",
+      "description": "Dit jaar zijn er welgeteld negen nieuwe windturbines bijgekomen in Vlaanderen, goed voor 47 megawatt aan vermogen. Zowel qua aantal als qua wattage is dat de kleinste groei sinds 2010. In dit tempo haalt Vlaanderen zijn eigen doelstelling wellicht niet.",
+      "pubDate": "Fri, 18 Dec 2026 04:00:00 GMT",
+      "score": 12,
+      "in_de7": true,
+      "image": "https://images.tijd.be/view?iid=Elvis:4J-aaPfz4FoAu2QhErKn0L&context=ONLINE&ratio=16/9&width=480&u=1797587648000"
+    },
+    {
       "id": "10709865",
       "title": "Droom van breed inzetbaar kankervaccin komt dichterbij, Moderna klimt bijna 10 procent",
       "link": "https://www.tijd.be/r/t/1/id/10709865",
@@ -240,7 +427,7 @@
       "pubDate": "Thu, 17 Dec 2026 14:47:45 GMT",
       "score": 2,
       "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:8JNTrmwxqqxBd_KAp7bm91&context=ONLINE&ratio=16/9&width=480&u=1797523173000"
+      "image": "https://images.tijd.be/view?iid=Elvis:8JNTrmwxqqxBd_KAp7bm91&context=ONLINE&ratio=16/9&width=480&u=1797572357000"
     },
     {
       "id": "10709651",
@@ -1368,7 +1555,7 @@
       "category": "Politiek & Economie",
       "description": "De G20-top op het landgoed van Donald Trump leverde een surrealistisch spektakel op, met Europese leiders die een louter virtueel aanwezige Russische president Vladimir Poetin de mantel uitveegden.",
       "pubDate": "Tue, 15 Dec 2026 06:41:56 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:B40LeRP5KcJA8_vKghvfgR&context=ONLINE&ratio=16/9&width=480&u=1797332015000"
     },
     {
       "id": "10707605",
@@ -1386,7 +1573,7 @@
       "category": "Sabato",
       "description": "Bij het Londense bureau The Future Laboratory weten ze als geen ander te benoemen wat 2027 voor ons in petto heeft. In hun wereldwijd bestelde trendrapport blikken ze vooruit in vijftig concrete voorspellingen.",
       "pubDate": "Tue, 15 Dec 2026 05:45:20 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:5uBc42GbqXbBeJv44fQpMw&context=ONLINE&ratio=16/9&width=480&u=1797272855000"
     },
     {
       "id": "10709439",
@@ -2310,7 +2497,7 @@
       "category": "Politiek & Economie",
       "description": "De Duitse politica Ursula von der Leyen heeft geen interesse in een derde termijn als voorzitster van de Europese Commissie. Haar huidige mandaat loopt tot 2029.",
       "pubDate": "Thu, 10 Dec 2026 20:49:19 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:8tcPe7Aba_O8bRCJU976Gk&context=ONLINE&ratio=16/9&width=480&u=1796935763000"
     },
     {
       "id": "10708937",
@@ -2328,7 +2515,7 @@
       "category": "Opinie",
       "description": "Een kwarteeuw geleden trad China toe tot de Wereldhandelsorganisatie, het begin van een spectaculair groeiverhaal dat het Westen vandaag met lede ogen aanziet. En dat de globalisering en de politiek jammer genoeg toxisch heeft gemaakt.",
       "pubDate": "Thu, 10 Dec 2026 20:25:38 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:1hq48kKr4UF8q84eT8gQjt&context=ONLINE&ratio=16/9&width=480&u=1796974232000"
     },
     {
       "id": "10708968",
@@ -2337,7 +2524,7 @@
       "category": "Politiek & Economie",
       "description": "Op aansturen van minister van Omgeving en Landbouw Jo Brouns wil Vlaanderen een ‘minimalistische’ invulling aan de Europese natuurherstelwet geven, om nieuw juridisch onheil voor vergunningen te vermijden. Bij de werkgevers gaat de duim omhoog, maar volgens natuurverenigingen zijn er net juridische risico’s.",
       "pubDate": "Thu, 10 Dec 2026 20:14:18 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:4-euPhg-KroBlxGQftcTpA&context=ONLINE&ratio=16/9&width=480&u=1796981337000"
     },
     {
       "id": "10708922",
@@ -2373,7 +2560,7 @@
       "category": "Politiek & Economie",
       "description": "Lukt het binnenkort om mannelijke onvruchtbaarheid te verhelpen? Onderzoekers aan het UZ Brussel zetten grote stappen. Ze transplanteerden teelbalweefsel bij een proefpersoon en vonden daar nu ook zaadcellen in - een wereldprimeur. ‘De kans dat hij er een kind mee kan verwekken, is reëel.’",
       "pubDate": "Thu, 10 Dec 2026 18:06:01 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:7V6XqCyIaNbAuUmbc3amL0&context=ONLINE&ratio=16/9&width=480&u=1796927661000"
     },
     {
       "id": "10709012",
@@ -4726,329 +4913,6 @@
       "score": 14,
       "in_de7": true,
       "image": "https://images.tijd.be/view?iid=Elvis:7B1s3A87qx48jD-764-7Aa&context=ONLINE&ratio=16/9&width=480&u=1796335456000"
-    },
-    {
-      "id": "10708154",
-      "title": "Wall Street: ‘Kwantumdreiging’ stuwt cybersecuritysector, maar fnuikt cryptowaarden",
-      "link": "https://www.tijd.be/r/t/1/id/10708154",
-      "category": "Markten Live",
-      "description": "New York bleef dicht bij huis. Cybersecurityspelers kregen een boost nu de Amerikaanse overheid de sector vraagt om vaart te maken met de overgang naar ‘post-kwantumcryptografie’. De bitcoin ging 11 procent lager en sleurde de crypto-aandelen met zich mee.",
-      "pubDate": "Thu, 03 Dec 2026 21:15:44 GMT",
-      "image": null
-    },
-    {
-      "id": "10708155",
-      "title": "Horecasector valt Vooruit aan in tv-spot: ‘Partij bedreigt onze bier- en cafécultuur’",
-      "link": "https://www.tijd.be/r/t/1/id/10708155",
-      "category": "Politiek & Economie",
-      "description": "In een televisiespotje openen de Vlaamse en Waalse horecaorganisaties de aanval op Vooruit. Ze achten de socialistische partij medeverantwoordelijk voor de 5.000 faillissementen dit jaar. ‘In plaats van in te zetten op eerlijke concurrentie en zuurstof voor ondernemers, kiest men steeds vaker voor nieuwe regels.’",
-      "pubDate": "Thu, 03 Dec 2026 21:02:37 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:0uXpC1r8aF4BVMax0Jss5M&context=ONLINE&ratio=16/9&width=480&u=1796373822000"
-    },
-    {
-      "id": "10708150",
-      "title": "Amerikaanse Senaat vernietigend voor Nvidia-topman Jensen Huang: ‘Gelooft u dat Elvis nog leeft?’",
-      "link": "https://www.tijd.be/r/t/1/id/10708150",
-      "category": "Dossiers",
-      "description": "In de VS hebben zowel Democratische als Republikeinse senatoren Nvidia-topman Jensen Huang stevig op de rooster gelegd na zijn affaire met een vermeende Chinese spionne. ‘Ik geloof geen woord van wat u zegt.’",
-      "pubDate": "Thu, 03 Dec 2026 20:08:42 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:50QvE4B44P9B65cwV7Z6A1&context=ONLINE&ratio=16/9&width=480&u=1796331819000"
-    },
-    {
-      "id": "10707840",
-      "title": "Jong Geweld | Norah Benmeridja: ‘Ik verkocht al mijn beleggingen om droom te realiseren’",
-      "link": "https://www.tijd.be/r/t/1/id/10707840",
-      "category": "Ondernemen",
-      "description": "De Tijd brengt onder de vlag WAW! nieuws over starters en groeibedrijven. In de rubriek Jong Geweld laten we beloftevolle ondernemers aan het woord. Vandaag: Norah Benmeridja, de oprichtster van 1SCP/D (One Scoop a Day), dat pioniert met gisten om eiwitpoeders te maken.",
-      "pubDate": "Thu, 03 Dec 2026 19:58:13 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:8-vfubHOKHw8tCqSBHv6u9&context=ONLINE&ratio=16/9&width=480&u=1796392374000"
-    },
-    {
-      "id": "10708059",
-      "title": "Nergens zonder weg in Vilvoorde",
-      "link": "https://www.tijd.be/r/t/1/id/10708059",
-      "category": "Dossiers",
-      "description": "Verdwalend in eigen land kijkt Rik Van Puymbroeck naar wat verwondert en soms overdondert.",
-      "pubDate": "Thu, 03 Dec 2026 19:31:43 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:3wHYuyBHail8oHLb8wuHTa&context=ONLINE&ratio=16/9&width=480&u=1796302538000"
-    },
-    {
-      "id": "10708146",
-      "title": "D’Ieteren komt met winstwaarschuwing: malaise in autodivisie kost tot 100 miljoen",
-      "link": "https://www.tijd.be/r/t/1/id/10708146",
-      "category": "Ondernemen",
-      "description": "D’Ieteren Group zet het mes in zijn winstverwachting voor dit jaar. Dat is een gevolg van groter dan verwachte problemen bij de autotak, zijn oerdivisie. De Elsense holding rekent niet langer op een kleine winstgroei maar op een beperkte krimp van de winst.",
-      "pubDate": "Thu, 03 Dec 2026 19:13:39 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:5jM9teTa4A18TBo5_kYdHg&context=ONLINE&ratio=16/9&width=480&u=1796329343000"
-    },
-    {
-      "id": "10708145",
-      "title": "Arizona blijft zichzelf kastijden over laatste miljard",
-      "link": "https://www.tijd.be/r/t/1/id/10708145",
-      "category": "Dossiers",
-      "description": "De Arizona-partijen hebben zichzelf zo hard verloren in communicatieoorlogjes, dat het niet meer lukt om de begroting op de klassieke manier in elkaar te vijzen. Het ultieme redmiddel is een conclaaf over het laatste nog te vinden miljard.",
-      "pubDate": "Thu, 03 Dec 2026 19:07:12 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:00qYNX8ZaAnAaDStbxRO0i&context=ONLINE&ratio=16/9&width=480&u=1796636750000"
-    },
-    {
-      "id": "10708142",
-      "title": "Aikido, Schoon Vlaams voor kansen grijpen",
-      "link": "https://www.tijd.be/r/t/1/id/10708142",
-      "category": "Opinie",
-      "description": "De waarschuwing van de Amerikaanse inlichtingendienst NSA toont dat onze digitale wereld almaar kwetsbaarder wordt. Het Gentse bedrijf Aikido dat daarin ook kansen liggen.",
-      "pubDate": "Thu, 03 Dec 2026 18:29:02 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:4j5dMtnGK0t9QB1vqwLLkm&context=ONLINE&ratio=16/9&width=480&u=1796682760000"
-    },
-    {
-      "id": "10708112",
-      "title": "Families achter Niko en ETAP Lighting slaan handen in mekaar",
-      "link": "https://www.tijd.be/r/t/1/id/10708112",
-      "category": "Ondernemen",
-      "description": "Andhers, de holding van de Niko-familie De Backer, investeert via een converteerbare lening in ETAP van de familie Joris. De twee bedrijven gaan in eerste instantie samenwerken, maar sluiten een overname of fusie in de toekomst niet uit. ‘Noem het een verlovingsperiode.’",
-      "pubDate": "Thu, 03 Dec 2026 17:48:30 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:DfioZDkGahR8JSOsDPAYHB&context=ONLINE&ratio=16/9&width=480&u=1796321925000"
-    },
-    {
-      "id": "10708057",
-      "title": "Oud-topvoetballer en ondernemer Mathieu Flamini leidt vers offensief in machtsstrijd bij FIFA",
-      "link": "https://www.tijd.be/r/t/1/id/10708057",
-      "category": "Ondernemen",
-      "description": "Een groep van 42 voormalige en huidige profvoetballers bundelt de krachten om inspraak te krijgen in het machtigste orgaan van de wereldbond FIFA. De initiatiefnemer is Mathieu Flamini, oud-voetballer bij Arsenal en dezer dagen ondernemer die werkt aan een alternatief voor de petrochemische industrie.",
-      "pubDate": "Thu, 03 Dec 2026 17:35:26 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:9kENTDBlqOY9lXLpZPOlAr&context=ONLINE&ratio=16/9&width=480&u=1796330223000"
-    },
-    {
-      "id": "10707968",
-      "title": "CEO EnergyVision: ‘Mijn rusteloosheid drijft het bedrijf vooruit’",
-      "link": "https://www.tijd.be/r/t/1/id/10707968",
-      "category": "Ondernemen",
-      "description": "EnergyVision is in korte tijd opgeklommen tot het nummer vier op de Vlaamse energiemarkt, en is op weg om de grootste laadpalenuitbater te worden. ‘Maar dat is onvoldoende’, zegt Maarten Michielssens, de CEO van het bedrijf dat genomineerd is voor de titel Onderneming van het Jaar. ‘We kijken naar transformatieve groei, en daarmee bedoel ik niet gewoon verdubbelen.’",
-      "pubDate": "Thu, 03 Dec 2026 17:20:44 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:5Kjo2WKdaC49KFTTvfw6iP&context=ONLINE&ratio=16/9&width=480&u=1796638427000"
-    },
-    {
-      "id": "10708125",
-      "title": "Meer tijd voor industrie om uitstoot af te bouwen: hervorming emissiehandel neemt eerste horde",
-      "link": "https://www.tijd.be/r/t/1/id/10708125",
-      "category": "Politiek & Economie",
-      "description": "De Europese industrie krijgt meer tijd om haar CO₂-uitstoot af te bouwen, maar minder dan haar afgelopen zomer nog werd voorgeschoteld. In ruil krijgt ze wel meer gratis uitstootrechten. Dat staat in een politiek akkoord dat in het Europees Parlement gesloten is over de hervorming van het emissiehandelssysteem.",
-      "pubDate": "Thu, 03 Dec 2026 16:42:48 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:886Xf9-qqFxBUsJ8ZycWub&context=ONLINE&ratio=16/9&width=480&u=1796316172000"
-    },
-    {
-      "id": "10708098",
-      "title": "Eén op de acht werklozen die uitkering verloren, is aan het werk",
-      "link": "https://www.tijd.be/r/t/1/id/10708098",
-      "category": "Politiek & Economie",
-      "description": "Sinds langdurig werklozen na twee jaar hun uitkering verliezen, zijn meer dan 21.000 van hen aan het werk gegaan. ‘Iedereen zou blij moeten zijn met deze cijfers’, zegt minister van Werk David Clarinval (MR).",
-      "pubDate": "Thu, 03 Dec 2026 16:17:00 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:FiZpGDdhqbF85--CqZOEiF&context=ONLINE&ratio=16/9&width=480&u=1796325489000"
-    },
-    {
-      "id": "10708024",
-      "title": "Europa raast door gasreserves en duikt onder het slechtste winterscenario",
-      "link": "https://www.tijd.be/r/t/1/id/10708024",
-      "category": "Ondernemen",
-      "description": "De al beperkte gasvoorraden in Europa worden de jongste dagen en weken sterk aangesproken. De vulgraad van de reserves zakt zo onder het worstcasescenario van de sector voor de winter. ‘De prijzen zullen structureel hoog blijven, ook al oogt de situatie in het Midden-Oosten wat beter.’",
-      "pubDate": "Thu, 03 Dec 2026 16:04:08 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:DwSTvymnaPfAt9aFjYILfD&context=ONLINE&ratio=16/9&width=480&u=1796390202000"
-    },
-    {
-      "id": "10708037",
-      "title": "Fusietraject ziekenhuizen Ronse en Oudenaarde gestrand",
-      "link": "https://www.tijd.be/r/t/1/id/10708037",
-      "category": "Politiek & Economie",
-      "description": "Er komt voorlopig geen geïntegreerd ziekenhuis in de Vlaamse Ardennen. Het AZ Glorieux in Ronse en het AZ Oudenaarde raken het niet eens over de organisatie en financiering. Het vastgelopen traject toont andermaal dat fuseren voor ziekenhuizen makkelijker is gezegd dan gedaan.",
-      "pubDate": "Thu, 03 Dec 2026 15:08:32 GMT",
-      "image": null
-    },
-    {
-      "id": "10708042",
-      "title": "België moet 18,5 miljoen euro betalen om geen asielzoekers over te nemen",
-      "link": "https://www.tijd.be/r/t/1/id/10708042",
-      "category": "Politiek & Economie",
-      "description": "België moet volgend jaar 18,5 miljoen euro betalen uit solidariteit met de Europese landen die de meeste asielzoekers ontvangen. Migratieminister Anneleen Van Bossuyt hoopt dat bedrag na onderhandelingen met Griekenland te doen dalen.",
-      "pubDate": "Thu, 03 Dec 2026 14:42:04 GMT",
-      "image": null
-    },
-    {
-      "id": "10708069",
-      "title": "Morphine brengt 27 jaar na podiumdood frontman nieuw album uit",
-      "link": "https://www.tijd.be/r/t/1/id/10708069",
-      "category": "Cultuur",
-      "description": "De coole slowrock van Morphine was in de jaren 1990 ongeëvenaard. ‘Cocoon’, een ‘nieuw’ album met bewerkte lost tapes, zet dat eens te meer in de verf. We spraken Dana Colley over zijn nieuwe saxofoonpartijen op de muziek van Mark Sandman, die in 1999 op een podium bezweek aan een hartaanval.",
-      "pubDate": "Thu, 03 Dec 2026 14:30:38 GMT",
-      "image": null
-    },
-    {
-      "id": "10708073",
-      "title": "Regering-De Wever blijft bij plan om zorg en onderwijs te laten ontsnappen aan hogere patrimoniumtaks",
-      "link": "https://www.tijd.be/r/t/1/id/10708073",
-      "category": "Politiek & Economie",
-      "description": "De federale meerderheidspartijen zijn het eens geraakt om de zorgsector en het onderwijs te laten ontsnappen aan de hogere patrimoniumtaks. Het Grondwettelijk Hof schrapte die uitzondering, maar de meerderheid voert ze nu opnieuw in. De fiscale drempels worden verdubbeld.",
-      "pubDate": "Thu, 03 Dec 2026 14:26:06 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:EbYcXSptqq78qZL3T76gpN&context=ONLINE&ratio=16/9&width=480&u=1796385894000"
-    },
-    {
-      "id": "10708000",
-      "title": "‘Historisch’ onderwijspact in laatste rechte lijn dankzij ‘goede verstandhouding tussen Demir en bonden’",
-      "link": "https://www.tijd.be/r/t/1/id/10708000",
-      "category": "Politiek & Economie",
-      "description": "Hoewel het langverwachte onderwijspact in de laatste rechte lijn nog wat hobbelt, is de landing ingezet. Het geheim volgens insiders: de aangezwengelde motor ‘Demir-vakbonden’.",
-      "pubDate": "Thu, 03 Dec 2026 14:19:04 GMT",
-      "image": null
-    },
-    {
-      "id": "10707980",
-      "title": "Hoe gepensioneerde Nederlandse prof Argenx op weg zette naar stermedicijn",
-      "link": "https://www.tijd.be/r/t/1/id/10707980",
-      "category": "Ondernemen",
-      "description": "Pionierswerk van een inmiddels gepensioneerde Utrechtse immunologieprofessor zette het Gentse Argenx op weg naar empasiprubart, potentieel het volgende stermedicijn. Zo’n cocreatie leverde ook al Vyvgart op, de blockbuster die miljarden binnenbrengt.",
-      "pubDate": "Thu, 03 Dec 2026 13:49:17 GMT",
-      "image": null
-    },
-    {
-      "id": "10675491",
-      "title": "Kerst aan zee? Drie nieuwe feestelijke kerstbars in Knokke-Heist",
-      "link": "https://www.tijd.be/r/t/1/id/10675491",
-      "category": "Sabato",
-      "description": "Op zoek naar een goede bar in Knokke? Dit zijn de favoriete bars van onze correspondent die de stad door en door kent.",
-      "pubDate": "Thu, 03 Dec 2026 13:05:57 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:EsmpiRZo4wKBIcz8G3eoqq&context=ONLINE&ratio=16/9&width=480&u=1796307995000"
-    },
-    {
-      "id": "10707969",
-      "title": "Eerste ruimtevaart- en defensiefonds van Jürgen Ingels (Smartfin) en Jan Hollez (Deliverect) haalt 80 miljoen op",
-      "link": "https://www.tijd.be/r/t/1/id/10707969",
-      "category": "Ondernemen",
-      "description": "Op enkele maanden tijd heeft investeringshuis Smartfin bij een eerste ‘closing’ 80 miljoen euro opgehaald voor zijn nieuwe ruimtevaart- en defensiefonds.",
-      "pubDate": "Thu, 03 Dec 2026 13:00:00 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:4RTnX3qBKas8qtZw37oVqk&context=ONLINE&ratio=16/9&width=480&u=1796318585000"
-    },
-    {
-      "id": "10708016",
-      "title": "Turkse beurs is goedkoopste ter wereld, maar bijna niemand durft erin te beleggen",
-      "link": "https://www.tijd.be/r/t/1/id/10708016",
-      "category": "Markten Live",
-      "description": "De Turkse beurs is de goedkoopste ter wereld. Toch mijden internationale beleggers de BIST100-index als de pest wegens schandalen en marktmanipulatie.",
-      "pubDate": "Thu, 03 Dec 2026 11:34:21 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:FMkYdD4KqSg8SJmIHY2kOF&context=ONLINE&ratio=16/9&width=480&u=1796300731000"
-    },
-    {
-      "id": "10708049",
-      "title": "AI-bedrijven lijken eerste echte killerapplicatie te hebben gevonden",
-      "link": "https://www.tijd.be/r/t/1/id/10708049",
-      "category": "Opinie",
-      "description": "Het moment waarop onderschepte communicatie ontcijferd kan worden, komt een heel stuk dichterbij. Ook cryptomunten zoals bitcoin lopen gevaar, mogelijk door een andere ontdekking die de beveiliging bedreigt.",
-      "pubDate": "Thu, 03 Dec 2026 11:25:24 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:Epke5KAR4CY8UggUCL-nfd&context=ONLINE&ratio=16/9&width=480&u=1796307758000"
-    },
-    {
-      "id": "10708035",
-      "title": "Aikido-oprichter na recordkapitaalronde: ‘Iedereen die potentieel hackbaar is, wordt vroeg of laat ook gehackt’",
-      "link": "https://www.tijd.be/r/t/1/id/10708035",
-      "category": "Ondernemen",
-      "description": "Het Gentse Aikido Security heeft nu het een waardering van 4 miljard dollar bereikt heeft niet alleen heel wat Gentse investeerders, maar ook zijn eigen werknemers een pak rijker gemaakt. ‘Vooral het feit dat we onze eigen groeiprognose konden kloppen heeft de waardering opgekrikt’, zegt medeoprichter en marketingdirecteur Felix Garriau.",
-      "pubDate": "Thu, 03 Dec 2026 11:18:28 GMT",
-      "image": null
-    },
-    {
-      "id": "10708005",
-      "title": "Gentse Immogra-tweeling verkoopt kantoor in oververhitte luchthavenregio",
-      "link": "https://www.tijd.be/r/t/1/id/10708005",
-      "category": "Ondernemen",
-      "description": "De Gentse projectontwikkelaar Immogra heeft een kantoorgebouw in Zaventem voor 33,5 miljoen euro verkocht aan de Franse groep Corum. In de luchthavenregio verrijzen massaal nieuwe kantoorcomplexen.",
-      "pubDate": "Thu, 03 Dec 2026 11:05:00 GMT",
-      "image": null
-    },
-    {
-      "id": "10707545",
-      "title": "De 7 beste tips voor het uitzoeken van het perfecte cadeau",
-      "link": "https://www.tijd.be/r/t/1/id/10707545",
-      "category": "Sabato",
-      "description": "De superpower van interieurontwerpster Christine Gachot is het uitzoeken van het perfecte cadeau. Wij verzamelden de zeven beste tips uit haar recente boek ‘The Thought That Counts’.",
-      "pubDate": "Thu, 03 Dec 2026 10:45:00 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:1UKs6Lbtq52A0uqtw2QmlH&context=ONLINE&ratio=16/9&width=480&u=1796300643000"
-    },
-    {
-      "id": "10708011",
-      "title": "Negen manieren om volgend jaar minder belastingen te betalen",
-      "link": "https://www.tijd.be/r/t/1/id/10708011",
-      "category": "Netto",
-      "description": "Naast de klassiekers zoals pensioensparen en giften, kunt u onder meer met extra pensioenopbouw en voorafbetalingen of een nieuwe elektrische wagen een belastingvoordeel doen. Denk ook na over de meerwaardebelasting.",
-      "pubDate": "Thu, 03 Dec 2026 10:23:33 GMT",
-      "image": null
-    },
-    {
-      "id": "10708018",
-      "title": "Werner Bronkhorst: de nieuwe wonderboy van de kunstwereld mét miljoenen volgers",
-      "link": "https://www.tijd.be/r/t/1/id/10708018",
-      "category": "Sabato",
-      "description": "De 25-jarige Zuid-Afrikaanse kunstenaar Werner Bronkhorst bereikt met zijn miniatuurschilderijen een miljoenenpubliek op Instagram en ziet zijn werken voor honderdduizenden dollars de deur uitgaan. Toch doet de twintiger er naar eigen zeggen alles aan om met beide benen op de grond te blijven.",
-      "pubDate": "Thu, 03 Dec 2026 10:06:23 GMT",
-      "image": "https://images.tijd.be/view?iid=Elvis:AtCwbg2e4_lAs_awtKZhXU&context=ONLINE&ratio=16/9&width=480&u=1796292387000"
-    },
-    {
-      "id": "10707988",
-      "title": "State of the Union | Stilte voor de politieke storm in Washington",
-      "link": "https://www.tijd.be/r/t/1/id/10707988",
-      "category": "Opinie",
-      "description": "Veel gematigde Democraten in de VS vinden dat hun partij de volgende twee jaar moet bewijzen dat ze ook beleid kan voeren.",
-      "pubDate": "Thu, 03 Dec 2026 09:23:18 GMT",
-      "image": null
-    },
-    {
-      "id": "10707540",
-      "title": "Hoe de vlam van Italiës beroemdste hond doofde: het verhaal achter het Agip-logo",
-      "link": "https://www.tijd.be/r/t/1/id/10707540",
-      "category": "Sabato",
-      "description": "Het overbekende logo van de tankstations van Eni, het voormalige Agip, braakt sinds de honderdste verjaardag van het bedrijf geen vlam meer uit. Een kleine, maar markante verandering in het Italiaanse straatbeeld.",
-      "pubDate": "Thu, 03 Dec 2026 05:46:43 GMT",
-      "image": null
-    },
-    {
-      "id": "10707926",
-      "title": "Vlaanderen haakt af voor overname Noordzee Helikopters",
-      "link": "https://www.tijd.be/r/t/1/id/10707926",
-      "category": "Ondernemen",
-      "description": "Vlaanderen heeft zich in de laatste rechte lijn teruggetrokken als medeovernemer van Noordzee Helikopters Vlaanderen (NHV). Daardoor hangt de overname van het Oostendse helikopterbedrijf aan een zijden draadje.",
-      "pubDate": "Thu, 03 Dec 2026 04:01:52 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:0D7RP_1dqJQ9emNwPAqsKE&context=ONLINE&ratio=16/9&width=480&u=1796245074000"
-    },
-    {
-      "id": "10707888",
-      "title": "Bedrijven die veel vergaderen schrikken werknemers af, bewijst studie",
-      "link": "https://www.tijd.be/r/t/1/id/10707888",
-      "category": "Ondernemen",
-      "description": "Kandidaten zijn minder bereid te solliciteren bij bedrijven die vaker vergaderen. Dat besluiten onderzoekers van de UGent in een nieuwe studie.",
-      "pubDate": "Thu, 03 Dec 2026 04:01:49 GMT",
-      "score": 2,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:3Rc5bfJJqgNB5D6M8_I7og&context=ONLINE&ratio=16/9&width=480&u=1796245755000"
-    },
-    {
-      "id": "10707127",
-      "title": "Langdurig zieken kosten grote bedrijven tienduizenden euro’s extra",
-      "link": "https://www.tijd.be/r/t/1/id/10707127",
-      "category": "Politiek & Economie",
-      "description": "In december vraagt de Rijksdienst voor Sociale Zekerheid (RSZ) een eerste solidariteitsbijdrage aan grotere bedrijven voor langdurig zieke medewerkers. Externe preventiediensten waarschuwen voor meerkosten van tien- tot honderdduizenden euro’s. ‘Maar een sanctie leidt niet automatisch tot betere re-integratie.’",
-      "pubDate": "Thu, 03 Dec 2026 04:01:47 GMT",
-      "score": 4,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:Aduz2knu4-58XFrEjkt67F&context=ONLINE&ratio=16/9&width=480&u=1796240798000"
-    },
-    {
-      "id": "10707843",
-      "title": "Registratie .be-adressen verhuist van Amerikaanse naar Franse servers",
-      "link": "https://www.tijd.be/r/t/1/id/10707843",
-      "category": "Ondernemen",
-      "description": "DNS Belgium, de beheerder van 1,7 miljoen .be-domeinnamen, ruilt de cloudaanbieder AWS (Amazon) voor het Franse Scaleway. ‘We willen minder afhankelijk zijn van Amerikaanse technologie.'",
-      "pubDate": "Thu, 03 Dec 2026 04:01:36 GMT",
-      "score": 4,
-      "in_de7": false,
-      "image": "https://images.tijd.be/view?iid=Elvis:5f1q8V1baAqAX-A2mvooGO&context=ONLINE&ratio=16/9&width=480&u=1796198797000"
     }
   ]
 }
