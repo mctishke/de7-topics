@@ -1,6 +1,105 @@
 {
   "articles": [
     {
+      "id": "10710641",
+      "title": "Wall Street bouwt winst verder uit op kerstavond",
+      "link": "https://www.tijd.be/r/t/1/id/10710641",
+      "category": "Markten Live",
+      "description": "Wall Street klom op kerstavond dankzij het herstel van de AI-aandelen en de verlenging van het handelsbestand tussen de VS en China.",
+      "pubDate": "Thu, 24 Dec 2026 18:20:44 GMT",
+      "score": 0,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:7lxon4uxKMoB5xTD2bWGYf&context=ONLINE&ratio=16/9&width=480&u=1798136443000"
+    },
+    {
+      "id": "10710651",
+      "title": "Cyberincident op website van Proximus",
+      "link": "https://www.tijd.be/r/t/1/id/10710651",
+      "category": "Ondernemen",
+      "description": "Proximus was eerder deze week slachtoffer van een cyberincident, meldde de telecomoperator donderdag. Klanten moeten geen actie ondernemen, maar het bedrijf raadt hen wel aan om waakzaam te zijn voor pogingen tot phishing.",
+      "pubDate": "Thu, 24 Dec 2026 17:57:55 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:3Oz11F4fqa4AiQBc0laohp&context=ONLINE&ratio=16/9&width=480&u=1798135078000"
+    },
+    {
+      "id": "10710646",
+      "title": "Veiligheidsdiensten waarschuwen vier  defensiebedrijven voor imminente dreiging",
+      "link": "https://www.tijd.be/r/t/1/id/10710646",
+      "category": "Politiek & Economie",
+      "description": "De militaire veiligheidsdiensten hebben defensiebedrijven in ons land gewaarschuwd voor een mogelijke aanslag vanavond. Dat vernam onze zusterkrant L’Echo.",
+      "pubDate": "Thu, 24 Dec 2026 16:56:10 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:0tvZsZPi4Jt95dE6sUHoTx&context=ONLINE&ratio=16/9&width=480&u=1798135720000"
+    },
+    {
+      "id": "10710639",
+      "title": "Meta moet verkoop van smartbrillen in Nederland stoppen na privacyvonnis",
+      "link": "https://www.tijd.be/r/t/1/id/10710639",
+      "category": "Ondernemen",
+      "description": "Meta moet de verkoop van zijn slimme brillen in Nederland per direct stopzetten. Volgens een rechtbank beschermt het Amerikaanse techbedrijf onvoldoende de privacy van omstanders tegen geheime opnames.",
+      "pubDate": "Thu, 24 Dec 2026 15:55:45 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:7sg2F58H4c38lYkM456WVD&context=ONLINE&ratio=16/9&width=480&u=1798127951000"
+    },
+    {
+      "id": "10710625",
+      "title": "Op de beleggersagenda volgende week: Chinese economie, Fed-notulen, verkorte beursweek",
+      "link": "https://www.tijd.be/r/t/1/id/10710625",
+      "category": "Markten Live",
+      "description": "Woensdagavond komen de Fed-notulen uit en donderdag publiceert China cijfers over de economische activiteit.",
+      "pubDate": "Thu, 24 Dec 2026 15:09:42 GMT",
+      "score": 0,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:03iqEf74aEb8-FLAxNcGJh&context=ONLINE&ratio=16/9&width=480&u=1798124986000"
+    },
+    {
+      "id": "10710619",
+      "title": "Handelaars kunnen kosten elektronische betalingen straks makkelijker vergelijken",
+      "link": "https://www.tijd.be/r/t/1/id/10710619",
+      "category": "Netto",
+      "description": "De FOD Economie werkt aan een gratis onlinevergelijker die zelfstandigen en handelaars moet helpen om de kosten van elektronische betalingen beter te begrijpen en te beheersen.",
+      "pubDate": "Thu, 24 Dec 2026 13:23:34 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:7_7KrPIJ4ggBzovo68W2Ij&context=ONLINE&ratio=16/9&width=480&u=1798118777000"
+    },
+    {
+      "id": "10710543",
+      "title": "Beursrally | Koop op vrijdag om 21.55 uur",
+      "link": "https://www.tijd.be/r/t/1/id/10710543",
+      "category": "Markten Live",
+      "description": "De Beursrally is ruim halfweg. Als u nog enkele plekken wilt opschuiven in het klassement, is het misschien tijd voor een iets minder conventionele strategie.",
+      "pubDate": "Thu, 24 Dec 2026 12:53:23 GMT",
+      "score": 0,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:25TTXXdx43n9nnHDvs6Ezj&context=ONLINE&ratio=16/9&width=480&u=1798116808000"
+    },
+    {
+      "id": "10710573",
+      "title": "Regering met uiterst rechts in Spanje stap dichterbij",
+      "link": "https://www.tijd.be/r/t/1/id/10710573",
+      "category": "Politiek & Economie",
+      "description": "De Spaanse conservatieve Partido Popular en het extreemrechtse Vox krijgen de controle over de senaat en het congres. Het is nog afwachten of Vox in de regering stapt, maar de tijd tikt voor PP-voorzitter Alberto Núñez Feijóo.",
+      "pubDate": "Thu, 24 Dec 2026 12:44:12 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:7IxY903qqpP8eiQ4a2dlTI&context=ONLINE&ratio=16/9&width=480&u=1798121278000"
+    },
+    {
+      "id": "10710585",
+      "title": "Koning betreurt in kersttoespraak ‘collectieve falen’",
+      "link": "https://www.tijd.be/r/t/1/id/10710585",
+      "category": "Politiek & Economie",
+      "description": "‘We kunnen ons geen langdurige crisis veroorloven’, zo maande koning Filip in zijn uitzonderlijk politieke kerstboodschap de politieke wereld aan om ‘de nodige moed’ te tonen en een uitweg uit de crisis te zoeken. ‘Als dat via verkiezingen zou lopen, hoop ik dat het land snel een volwaardige regering krijgt.’",
+      "pubDate": "Thu, 24 Dec 2026 12:00:00 GMT",
+      "score": 5,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:Fx-rCitMaQoBQuvfCqOhmH&context=ONLINE&ratio=16/9&width=480&u=1798118616000"
+    },
+    {
       "id": "10710584",
       "title": "Nissan hernieuwt vrijage met Honda door acute geldnood",
       "link": "https://www.tijd.be/r/t/1/id/10710584",
