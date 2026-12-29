@@ -1,6 +1,160 @@
 {
   "articles": [
     {
+      "id": "10710828",
+      "title": "Beleggersagenda van woensdag 30 december: nieuwjaarsboodschap van de Fed",
+      "link": "https://www.tijd.be/r/t/1/id/10710828",
+      "category": "Markten Live",
+      "description": "Spijts gemor van Amerikaans president Donald Trump, die de Fed deze week ‘de gevaarlijkste vijand’ noemde, blijft de boodschap van de centrale bank helder: er zijn meer renteverhoging nodig in 2027.",
+      "pubDate": "Tue, 29 Dec 2026 13:00:49 GMT",
+      "score": 0,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:DDzJzPim4tR8rM_62B_OLy&context=ONLINE&ratio=16/9&width=480&u=1798527868000"
+    },
+    {
+      "id": "10710852",
+      "title": "Heeft Europa een omgekeerd veto nodig?",
+      "link": "https://www.tijd.be/r/t/1/id/10710852",
+      "category": "Opinie",
+      "description": "Externe gebeurtenissen kunnen het economische voortbestaan van Europese lidstaten bedreigen. De Europese besluitvorming verloopt te traag om daarop adequaat te reageren.",
+      "pubDate": "Tue, 29 Dec 2026 12:33:44 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:CPkYszGdKek9aJu5t2yuDI&context=ONLINE&ratio=16/9&width=480&u=1798547628000"
+    },
+    {
+      "id": "10710570",
+      "title": "Theatermaker Jaha Koo: ‘Het stoorde mij dat 80 procent van het curriculum op Koreaanse toneelscholen uit de westerse canon bestaat’",
+      "link": "https://www.tijd.be/r/t/1/id/10710570",
+      "category": "Cultuur",
+      "description": "De Zuid-Koreaanse theatermaker Jaha Koo, die in Gent woont, sleepte dit jaar als jongste en eerste Aziatische laureaat ooit de International Ibsen Award in de wacht. In de sector staat die officieus bekend als de Nobelprijs voor het Theater.",
+      "pubDate": "Tue, 29 Dec 2026 12:33:32 GMT",
+      "score": 5,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:3oRdjyRvKj08duF9P0JlQS&context=ONLINE&ratio=16/9&width=480&u=1798548769000"
+    },
+    {
+      "id": "10710869",
+      "title": "Chauffeursdienst Get Driven neemt sectorgenoot in Nederland over",
+      "link": "https://www.tijd.be/r/t/1/id/10710869",
+      "category": "Ondernemen",
+      "description": "Met een tweede overname in Nederland toont chauffeursdienst Get Driven ambitieuze consolidatieplannen. In de tweede helft van komend jaar wil het West-Vlaamse bedrijf ook in Duitsland actief worden.",
+      "pubDate": "Tue, 29 Dec 2026 12:05:21 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:00wJkUY8qkB8qRgoeVMtwE&context=ONLINE&ratio=16/9&width=480&u=1798548736000"
+    },
+    {
+      "id": "10710863",
+      "title": "Geen verrassing: Vooruit wijst nieuw begrotingsvoorstel De Wever af",
+      "link": "https://www.tijd.be/r/t/1/id/10710863",
+      "category": "Politiek & Economie",
+      "description": "Vooruit wijst het nieuwe begrotingsvoorstel van premier Bart De Wever (N-VA) af wegens ‘nog altijd onevenwichtig’. Daarmee lijkt de reddingspoging van de Arizona-coalitie dood en wenken waarschijnlijk vervroegde verkiezingen.",
+      "pubDate": "Tue, 29 Dec 2026 11:54:49 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:8QWwUOOyqWj9DthR3CvVd1&context=ONLINE&ratio=16/9&width=480&u=1798549495000"
+    },
+    {
+      "id": "10710868",
+      "title": "Ook bankgroep NIBC offline door cyberdreiging",
+      "link": "https://www.tijd.be/r/t/1/id/10710868",
+      "category": "Ondernemen",
+      "description": "Klanten van het Nederlandse NIBC, dat zich ook in ons land profileert als prijsbreker op de spaarmarkt, kunnen niet bankieren nu de groep tijdelijk offline gaat om mogelijke cyberaanvallen te voorkomen. Ook de sites en de apps van de Belgische banken Degroof Petercam en Bank Nagelmackers blijven vooralsnog onbereikbaar.",
+      "pubDate": "Tue, 29 Dec 2026 11:36:01 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:D9A14qmg4zu95RaoF95S7W&context=ONLINE&ratio=16/9&width=480&u=1798549888000"
+    },
+    {
+      "id": "10709559",
+      "title": "De Tijdcapsule | Koen De Bouw (acteur): ‘Ik check ’s ochtends eerst beveiligingscamera’s om het wild te zien dat door de tuin liep’",
+      "link": "https://www.tijd.be/r/t/1/id/10709559",
+      "category": "Dossiers",
+      "description": "Koen De Bouw (62) is acteur. Deze week neemt hij plaats in De Tijdcapsule. Vandaag: de tegenwoordige tijd.",
+      "pubDate": "Tue, 29 Dec 2026 11:30:00 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:3z_Ns7424M_8zFT8lbHo6d&context=ONLINE&ratio=16/9&width=480&u=1798546745000"
+    },
+    {
+      "id": "10710871",
+      "title": "Moederbedrijf Telenet verkoopt belang in netwerkbedrijf Wyre voor ruim 700 miljoen euro",
+      "link": "https://www.tijd.be/r/t/1/id/10710871",
+      "category": "Ondernemen",
+      "description": "Liberty Global, het moederbedrijf van Telenet, verkoopt een meerderheidsbelang in het Vlaamse netwerkbedrijf Wyre voor 711 miljoen euro aan de investeringsgroep Ardian. Fluvius, dat ook interesse had in een verkoop, blijft vooranslnog zitten.",
+      "pubDate": "Tue, 29 Dec 2026 11:27:57 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:4t3P6WvCqIuA-RFEbgTnrO&context=ONLINE&ratio=16/9&width=480&u=1798549705000"
+    },
+    {
+      "id": "10710853",
+      "title": "‘Warren Buffett van Arabië’ verkoopt voor 2 miljard dollar aandelen van Meta, Uber en Citi",
+      "link": "https://www.tijd.be/r/t/1/id/10710853",
+      "category": "Markten Live",
+      "description": "De Saoedische prins Alwaleed bin Talal heeft voor zo’n 2 miljard dollar belangen in multinationals verkocht. Hij herinvesteert de ontvangen miljarden in Saudi-Arabië.",
+      "pubDate": "Tue, 29 Dec 2026 10:36:09 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:11JhhSWr4KGBymw4NwBSTt&context=ONLINE&ratio=16/9&width=480&u=1798546962000"
+    },
+    {
+      "id": "10710843",
+      "title": "75.000 doden door Israëlisch geweld in Gaza sinds begin oorlog",
+      "link": "https://www.tijd.be/r/t/1/id/10710843",
+      "category": "Dossiers",
+      "description": "In Gaza viel maandag de 75.000ste dode sinds het begin van het Israëlisch offensief. Sinds het staakt-het-vuren van een jaar geleden zijn volgens het ministerie van Gezondheid in Gaza minstens 1.849 Palestijnen overleden.",
+      "pubDate": "Tue, 29 Dec 2026 10:16:01 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:4cYxk4jiqQ28cGcLLSfh-V&context=ONLINE&ratio=16/9&width=480&u=1798540324000"
+    },
+    {
+      "id": "10709746",
+      "title": "Een huis kopen is een tweede job",
+      "link": "https://www.tijd.be/r/t/1/id/10709746",
+      "category": "Opinie",
+      "description": "2027 wordt een bijzonder jaar voor Abdelkarim Bellafkih en zijn gezin. Eindelijk hopen ze in hun nieuwe woning te trekken. ‘Een woning kopen is meer dan van adres veranderen’, schrijft hij. Hier vertelt hij zijn traject en wat hij daaruit geleerd heeft.",
+      "pubDate": "Tue, 29 Dec 2026 07:52:50 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:51o56lwbac29PWJgPNcWdh&context=ONLINE&ratio=16/9&width=480&u=1798547592000"
+    },
+    {
+      "id": "10708589",
+      "title": "Dit zijn de 5 interessantste horlogelanceringen van 2026",
+      "link": "https://www.tijd.be/r/t/1/id/10708589",
+      "category": "Sabato",
+      "description": "2026 was een bijzonder druk jaar voor horlogefans. De grenzen van design en techniek werden steeds verder opgezocht. Van een onverwachte samenwerking die voor rijen aan de winkeldeur zorgt tot verfijnde complicaties in ultradunne kasten: dit zijn vijf lanceringen die 2026 kleur gaven.",
+      "pubDate": "Tue, 29 Dec 2026 05:45:49 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:7rXncXWqqhZ9qgxkCpIG4y&context=ONLINE&ratio=16/9&width=480&u=1797600472000"
+    },
+    {
+      "id": "10710831",
+      "title": "Cubaanse drones vormen geen direct gevaar voor VS, zeggen experts",
+      "link": "https://www.tijd.be/r/t/1/id/10710831",
+      "category": "Politiek & Economie",
+      "description": "De Cubaanse drones die het Amerikaanse leger maandag onder vuur nam, vormen geen onmiddellijk gevaar voor het Amerikaanse vasteland. Dat zeggen onafhankelijke analisten en voormalige Pentagon-functionarissen in The New York Times.",
+      "pubDate": "Tue, 29 Dec 2026 05:36:58 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:DRkAw74FK749MkNw3MkmXP&context=ONLINE&ratio=16/9&width=480&u=1798539970000"
+    },
+    {
+      "id": "10710800",
+      "title": "Voormalige TVH-CEO Dominiek Valcke koopt zich in bij Italiaanse liftenbedrijf Donati",
+      "link": "https://www.tijd.be/r/t/1/id/10710800",
+      "category": "Ondernemen",
+      "description": "Na zijn vertrek vorig jaar als CEO bij de machineonderdelenspecialist TVH (D’Ieteren) koopt de ondernemer Dominiek Valcke een meerderheidsbelang in de Italiaanse distributeur van wisselstukken voor liften Donati. Hij wil ermee verdere overnames doen.",
+      "pubDate": "Tue, 29 Dec 2026 04:00:00 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:2HGAJYR-Kmm97cSmwwarUs&context=ONLINE&ratio=16/9&width=480&u=1798529988000"
+    },
+    {
       "id": "10710820",
       "title": "Wall Street: Cuba deert beleggers niet, chipban wel",
       "link": "https://www.tijd.be/r/t/1/id/10710820",
@@ -115,7 +269,7 @@
       "category": "Netto",
       "description": "De jaarlijkse onroerende voorheffing die eigenaars betalen op hun vastgoed en die gebaseerd is op het kadastraal inkomen, zal door de indexering in 2027 met 3,6 procent stijgen. Ook andere fiscale grensbedragen, zoals de vrijstelling voor de meerwaardebelasting, worden geïndexeerd.",
       "pubDate": "Mon, 28 Dec 2026 15:10:46 GMT",
-      "image": null
+      "image": "https://images.tijd.be/view?iid=Elvis:3upXJGDqaoR8IQdDxQd9bF&context=ONLINE&ratio=16/9&width=480&u=1798526414000"
     },
     {
       "id": "10710755",
