@@ -1,6 +1,182 @@
 {
   "articles": [
     {
+      "id": "10710758",
+      "title": "Nergens zonder weg in Brussel",
+      "link": "https://www.tijd.be/r/t/1/id/10710758",
+      "category": "Dossiers",
+      "description": "Verdwalend in eigen land kijkt Rik Van Puymbroeck naar wat verwondert en soms overdondert.",
+      "pubDate": "Tue, 29 Dec 2026 19:30:00 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:AvJYsmz64Bn9n-50LH46di&context=ONLINE&ratio=16/9&width=480&u=1798575589000"
+    },
+    {
+      "id": "10710923",
+      "title": "Na drie ruimtewandelingen is kapot koelsysteem ISS hersteld",
+      "link": "https://www.tijd.be/r/t/1/id/10710923",
+      "category": "Ondernemen",
+      "description": "Er waren drie ruimtewandelingen voor nodig, maar de astronauten van het internationale ruimtestation ISS zijn er dinsdag in geslaagd om het defecte koelsysteem te herstellen.",
+      "pubDate": "Tue, 29 Dec 2026 19:05:04 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:DSGJCXBPqKFAum_8ay-bVi&context=ONLINE&ratio=16/9&width=480&u=1798571107000"
+    },
+    {
+      "id": "10710906",
+      "title": "Renteklim en hack bij Alphabet duwen Wall Street lager",
+      "link": "https://www.tijd.be/r/t/1/id/10710906",
+      "category": "Markten Live",
+      "description": "Wall Street is bezig aan een tweede verliesdag op rij. De Amerikaanse tienjaarsrente klimt in de aanloop naar de Fed-notulen, terwijl een hack bij Google en de nakende exportbeperkingen voor AI-chips op de techaandelen wegen. Moderna springt hoger na een overwinning in een octrooigeschil.",
+      "pubDate": "Tue, 29 Dec 2026 18:44:28 GMT",
+      "score": 0,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:4V9SrKGp4029Fm9DTtOozz&context=ONLINE&ratio=16/9&width=480&u=1798570352000"
+    },
+    {
+      "id": "10710903",
+      "title": "Politie gebruikt dan toch geen pepperballwapens op oudejaar",
+      "link": "https://www.tijd.be/r/t/1/id/10710903",
+      "category": "Politiek & Economie",
+      "description": "De politie zal op oudejaarsavond dan toch geen pepperballwapens inzetten tegen relschoppers. Volgens minister van Binnenlandse Zaken Bernard Quintin zijn de juiste voorwaarden niet vervuld.",
+      "pubDate": "Tue, 29 Dec 2026 18:33:21 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:EsPf3dHR4wyAXpcpLDy_HQ&context=ONLINE&ratio=16/9&width=480&u=1798574846000"
+    },
+    {
+      "id": "10710839",
+      "title": "Amerikaanse aanval treft Cuba in volle crisis: ‘Situatie is catastrofaal’",
+      "link": "https://www.tijd.be/r/t/1/id/10710839",
+      "category": "Politiek & Economie",
+      "description": "Cuba heeft er volgens de Verenigde Naties mogelijk het moeilijkste jaar uit zijn recente geschiedenis op zitten. Een Amerikaanse olieblokkade duwde de economie, die al drie jaar kromp, nog dieper in de recessie – en dan moest de aanval op hoofdstad Havana nog plaatsvinden. ‘De situatie in het land is catastrofaal.’",
+      "pubDate": "Tue, 29 Dec 2026 17:51:42 GMT",
+      "score": 5,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:1ceIhLcmafV9FTrVosPt_B&context=ONLINE&ratio=16/9&width=480&u=1798573487000"
+    },
+    {
+      "id": "10710904",
+      "title": "Marco Rubio neemt als Cuba-havik groot risico met oog op presidentiële ambities",
+      "link": "https://www.tijd.be/r/t/1/id/10710904",
+      "category": "Politiek & Economie",
+      "description": "Als minister van Buitenlandse Zaken voerde Marco Rubio de Amerikaanse druk tegen Cuba, het geboorteland van zijn ouders, stelselmatig op. Maar de aanval op Havana kan zijn eigen politieke toekomst tekenen.",
+      "pubDate": "Tue, 29 Dec 2026 17:43:18 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:6ugbK73dakSAhtlwZS46zQ&context=ONLINE&ratio=16/9&width=480&u=1798573537000"
+    },
+    {
+      "id": "10710908",
+      "title": "Trump speelt Xi opnieuw in de kaart met claim dat ‘Taiwan China is’",
+      "link": "https://www.tijd.be/r/t/1/id/10710908",
+      "category": "Politiek & Economie",
+      "description": "Donald Trump fulmineert tegen een plan waarmee het Amerikaanse Congres de export van chips naar China inperkt en zaait in één adem verse twijfel over de status van Taiwan. Dat sterkt de Chinezen in hun historische claim op het strategische eiland.",
+      "pubDate": "Tue, 29 Dec 2026 17:37:00 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:3thY51-jqIKBDCqyiVNdJ3&context=ONLINE&ratio=16/9&width=480&u=1798574784000"
+    },
+    {
+      "id": "10710720",
+      "title": "Marine Le Pen als president van Frankrijk? Europa zet zich alvast schrap",
+      "link": "https://www.tijd.be/r/t/1/id/10710720",
+      "category": "Politiek & Economie",
+      "description": "Terwijl haar uitdagers om de tweede plaats in de peilingen vechten, blijft de ultrarechtse Marine Le Pen in polepositie liggen om de volgende president van Frankrijk te worden. Zal de nationalistische politica de ondergang van het Europese project inluiden? ‘Ze lijkt het te willen opblazen van binnenuit.’",
+      "pubDate": "Tue, 29 Dec 2026 17:25:00 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:COb-HJw_aQRBZ_k5aUoVJU&context=ONLINE&ratio=16/9&width=480&u=1798571720000"
+    },
+    {
+      "id": "10708303",
+      "title": "Frans Muller, de architect van Ahold Delhaize, gaat met pensioen: ‘Je moet als kleiner bedrijf het grotere durven te bellen’",
+      "link": "https://www.tijd.be/r/t/1/id/10708303",
+      "category": "Ondernemen",
+      "description": "Frans Muller smeedde Ahold en Delhaize tot één supermarktgroep, die dankzij besparingen kon investeren in betere winkels. Overnames, zoals de Tesco-winkels in Tsjechië en Slovakije vorige maand, deden de groep fors groeien. ‘Ik zie steeds meer momentum voor deals’, zegt de CEO van Ahold Delhaize aan de vooravond van zijn pensioen.",
+      "pubDate": "Tue, 29 Dec 2026 16:55:30 GMT",
+      "score": 3,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:5w4WzwNVK26AMUutwzU-mz&context=ONLINE&ratio=16/9&width=480&u=1798573931000"
+    },
+    {
+      "id": "10710880",
+      "title": "Colruyt: mind the gap(s)",
+      "link": "https://www.tijd.be/r/t/1/id/10710880",
+      "category": "Markten Live",
+      "description": "Terwijl de Europese beurzen een achtste winstdag op rij realiseerden, moest de Bel20 even afhaken. Colruyt won terrein. Volgens Degroof Petercam kan de inkoop van eigen aandelen de koers tot 38 euro ondersteunen. Toch houdt het beurshuis vast aan zijn ‘afbouwen’-advies, omdat de loonkosten sneller dreigen te stijgen dan de omzet.",
+      "pubDate": "Tue, 29 Dec 2026 16:39:31 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:C54xVQ3RayiB5Wt5ATTkNR&context=ONLINE&ratio=16/9&width=480&u=1798565005000"
+    },
+    {
+      "id": "10710894",
+      "title": "Hoeveel Belgische bezoekers trekt de gehypete documentaire rond Elizabeth Holmes?",
+      "link": "https://www.tijd.be/r/t/1/id/10710894",
+      "category": "Cultuur",
+      "description": "Woensdag verschijnt ‘You Can See Everything’ in de Belgische bioscopen. De documentaire rond de gevallen onderneemster Elizabeth Holmes beroert al maanden de gemoederen in de Verenigde Staten en heeft al bijna 140 miljoen dollar opgebracht. Ook de eerste sporadische voorstellingen in België waren uitverkocht.",
+      "pubDate": "Tue, 29 Dec 2026 16:27:02 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:A6IbKuOYav-AIfxR7qptxg&context=ONLINE&ratio=16/9&width=480&u=1798576133000"
+    },
+    {
+      "id": "10710918",
+      "title": "Bankkosten: wat verandert bij uw bank in 2027?",
+      "link": "https://www.tijd.be/r/t/1/id/10710918",
+      "category": "Netto",
+      "description": "Verschillende Belgische banken passen vanaf januari hun tarieven aan. Vooral zichtrekeningen, loketverrichtingen en papieren rekeninguittreksels worden duurder.",
+      "pubDate": "Tue, 29 Dec 2026 16:11:51 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:FLgr5Pxn4_489IE2Q-1XBd&context=ONLINE&ratio=16/9&width=480&u=1798560816000"
+    },
+    {
+      "id": "10710899",
+      "title": "Spaanse koning schuift PP-leider Feijóo naar voren als formateur",
+      "link": "https://www.tijd.be/r/t/1/id/10710899",
+      "category": "Politiek & Economie",
+      "description": "De Spaanse koning Felipe VI heeft de voorzitter van de rechtse Partido Popular, Alberto Núñez Feijóo, dinsdag officieel aangewezen als formateur. De demarche kwam er nadat het ultrarechtse Vox hem bevestigd had de conservatief aan het premierschap te willen helpen.",
+      "pubDate": "Tue, 29 Dec 2026 15:46:59 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:1MRDblaK4VsAFZZqhKk2OD&context=ONLINE&ratio=16/9&width=480&u=1798560416000"
+    },
+    {
+      "id": "10710897",
+      "title": "Hackers maken software Gemini-modellen buit bij cyberaanval op Google",
+      "link": "https://www.tijd.be/r/t/1/id/10710897",
+      "category": "Ondernemen",
+      "description": "Bij Google zijn hackers tijdens de kerstdagen aan de haal gegaan met de broncode achter modellen van zijn Gemini-chatbot. Dat meldt het bedrijf in een officieel document bij de Amerikaanse beurswaakhond.",
+      "pubDate": "Tue, 29 Dec 2026 15:29:30 GMT",
+      "score": 4,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:910uhTapK3kAx5i5BV7rPU&context=ONLINE&ratio=16/9&width=480&u=1798575373000"
+    },
+    {
+      "id": "10710881",
+      "title": "Crelan en Europabank moeten samen witwasboete van 1,3 miljoen betalen",
+      "link": "https://www.tijd.be/r/t/1/id/10710881",
+      "category": "Ondernemen",
+      "description": "De bankgroep Crelan en haar kleinere dochter Europabank moeten samen een witwasboete van meer dan 1 miljoen euro betalen. Volgens de Nationale Bank lieten beide instellingen jarenlang steken vallen in de manier waarop ze verdachte transacties opspoorden.",
+      "pubDate": "Tue, 29 Dec 2026 15:01:05 GMT",
+      "score": 5,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:5xHw0WboKFWB_xCIHFBkTq&context=ONLINE&ratio=16/9&width=480&u=1798571317000"
+    },
+    {
+      "id": "10710898",
+      "title": "Autokeuring in garage stap dichterbij: Vlaamse regering keurde decreet goed",
+      "link": "https://www.tijd.be/r/t/1/id/10710898",
+      "category": "Politiek & Economie",
+      "description": "De Vlaamse regering heeft op haar laatste ministerraad voor de kerstvakantie het ontwerpdecreet goedgekeurd dat de autokeuring in de garage mogelijk zal maken. Dat meldt minister van Mobiliteit Annick De Ridder (N-VA). Het gaat om het tweede luik in de hervorming van de sector, na onder meer de verlaging van de keuringsfrequentie.",
+      "pubDate": "Tue, 29 Dec 2026 14:56:37 GMT",
+      "score": 2,
+      "in_de7": false,
+      "image": "https://images.tijd.be/view?iid=Elvis:FWFWj_Cy4It8FFV31hazRt&context=ONLINE&ratio=16/9&width=480&u=1798556201000"
+    },
+    {
       "id": "10710828",
       "title": "Beleggersagenda van woensdag 30 december: nieuwjaarsboodschap van de Fed",
       "link": "https://www.tijd.be/r/t/1/id/10710828",
